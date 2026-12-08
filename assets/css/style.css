@@ -549,10 +549,7 @@ body .hero.hero-scenic { background: none; padding: 0 0 8px; }
   position: relative; height: clamp(240px, 37vw, 520px);
   background: url("../img/home-background.jpg") center 52% / cover no-repeat;
 }
-.hero-scenic .hero-photo::after {
-  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 22%;
-  background: linear-gradient(180deg, rgba(251,250,246,0), var(--paper));
-}
+.hero-scenic .hero-photo { margin-bottom: 28px; }
 body .hero.hero-scenic .hero-inner { display: block; }
 body .hero.hero-scenic .hero-text { max-width: 780px; margin: 4px auto 0; text-align: center; }
 body.layout-banner .hero.hero-scenic .hero-text { position: static; color: inherit; background: none; }
