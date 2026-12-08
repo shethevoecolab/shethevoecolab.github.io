@@ -11,7 +11,7 @@
   {% assign favicon = site.static_files | where: "path", "/assets/img/favicon.png" | first %}
   {% if favicon %}<link rel="icon" href="{{ '/assets/img/favicon.png' | relative_url }}">{% endif %}
 </head>
-<body class="theme-{{ site.theme | default: 'field-guide' }} layout-{{ site.layout_style | default: 'classic' }} research-{{ site.research_style | default: 'magazine' }} fonts-{{ site.font_pair | default: 'fraunces' }}">
+<body class="theme-{{ site.color_theme | default: 'field-guide' }} layout-{{ site.layout_style | default: 'classic' }} research-{{ site.research_style | default: 'magazine' }} fonts-{{ site.font_pair | default: 'fraunces' }}">
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} home">
