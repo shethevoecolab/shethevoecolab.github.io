@@ -72,9 +72,6 @@
 
 - section: PERSIST
   photos:
-    - file: cardinalis-greenhouse.jpg
-      caption: "Mimulus cardinalis in the greenhouse (2018)"
-      year: 2018
     - file: river-wading.jpg
       caption: "Fieldwork along a river (2017)"
       year: 2017
