@@ -1,0 +1,36 @@
+---
+layout: default
+title: Photos
+scripts: true
+---
+<section class="page-head">
+  <div class="wrap">
+    <h1>Photos</h1>
+    <nav class="jump" aria-label="Sections">
+      {% for s in site.data.photos %}<a href="#{{ s.section | slugify }}">{{ s.section }}</a>{% endfor %}
+    </nav>
+  </div>
+</section>
+<div class="wrap">
+  {% for s in site.data.photos %}
+  <section id="{{ s.section | slugify }}"{% if s.captions == "always" %} class="captions-always"{% endif %}>
+    <h2 class="section-title">{{ s.section }}</h2>
+    {% assign dated = s.photos | where_exp: "ph", "ph.year" %}
+    {% assign undated = s.photos | where_exp: "ph", "ph.year == nil" %}
+    {% if s.sort == "alphabetical" %}{% assign undated = undated | sort: "caption" %}{% endif %}
+    {% if dated.size > 0 %}
+      {% assign by_year = dated | group_by: "year" | sort: "name" | reverse %}
+      {% comment %} newest first; the year is shown in each caption, not as a heading {% endcomment %}
+      <div class="gallery">{% for y in by_year %}{% for ph in y.items %}{% include photo.html ph=ph section=s %}{% endfor %}{% endfor %}</div>
+    {% endif %}
+    {% if undated.size > 0 %}
+      <div class="gallery">{% for ph in undated %}{% include photo.html ph=ph section=s %}{% endfor %}</div>
+    {% endif %}
+  </section>
+  {% endfor %}
+</div>
+<dialog id="lightbox" aria-label="Photo viewer">
+  <button type="button" class="lightbox-close" aria-label="Close">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>

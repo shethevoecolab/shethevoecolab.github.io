@@ -1,0 +1,25 @@
+{% assign person = include.person %}{% capture photo_path %}/assets/img/people/{{ person.photo }}{% endcapture %}{% assign photo_file = nil %}{% if person.photo %}{% assign photo_file = site.static_files | where: "path", photo_path | first %}{% endif %}
+<article class="person{% if include.alum %} person-alum{% endif %}">
+  <div class="person-photo">
+    {% if photo_file %}
+      <img src="{{ photo_path | relative_url }}" alt="{{ person.name }}" loading="lazy">
+    {% else %}
+      {% assign name_parts = person.name | split: " " %}
+      <span class="initials" aria-hidden="true">{{ name_parts.first | slice: 0 }}{{ name_parts.last | slice: 0 }}</span>
+    {% endif %}
+  </div>
+  <div class="person-body">
+    <h3>{{ person.name }}{% if person.pronouns %} <span class="pronouns">({{ person.pronouns }})</span>{% endif %}</h3>
+    <p class="person-role">{{ person.role }}{% if person.start %} <span class="years">{% if person.end == nil %}{{ person.start }}–present{% elsif person.end == person.start %}{{ person.start }}{% else %}{{ person.start }}–{{ person.end }}{% endif %}</span>{% endif %}</p>
+    {% if person.now %}<p class="person-now"><span>Current position{% if person.now_note %} ({{ person.now_note }}){% endif %}:</span> {{ person.now | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>{% endif %}
+    {% if person.bio %}
+      <div class="person-bio">{{ person.bio | markdownify }}</div>
+    {% endif %}
+    {% if person.email or person.links %}
+    <p class="person-links">
+      {% if person.email %}<a href="mailto:{{ person.email }}">{{ person.email }}</a>{% endif %}
+      {% for l in person.links %}<a class="pill" href="{{ l.url }}">{{ l.label }}</a>{% endfor %}
+    </p>
+    {% endif %}
+  </div>
+</article>

@@ -1,0 +1,66 @@
+/* Fonts are stored with the site (no outside font service needed). */
+@font-face{font-family:"Fraunces";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/fraunces-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Fraunces";font-style:italic;font-weight:400;font-display:swap;src:url("../fonts/fraunces-latin-400-italic.woff2") format("woff2")}
+@font-face{font-family:"Fraunces";font-style:normal;font-weight:600;font-display:swap;src:url("../fonts/fraunces-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Fraunces";font-style:italic;font-weight:600;font-display:swap;src:url("../fonts/fraunces-latin-600-italic.woff2") format("woff2")}
+@font-face{font-family:"Fraunces";font-style:normal;font-weight:700;font-display:swap;src:url("../fonts/fraunces-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Fraunces";font-style:italic;font-weight:700;font-display:swap;src:url("../fonts/fraunces-latin-700-italic.woff2") format("woff2")}
+@font-face{font-family:"Source Sans 3";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/source-sans-3-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Source Sans 3";font-style:italic;font-weight:400;font-display:swap;src:url("../fonts/source-sans-3-latin-400-italic.woff2") format("woff2")}
+@font-face{font-family:"Source Sans 3";font-style:normal;font-weight:600;font-display:swap;src:url("../fonts/source-sans-3-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Source Sans 3";font-style:italic;font-weight:600;font-display:swap;src:url("../fonts/source-sans-3-latin-600-italic.woff2") format("woff2")}
+@font-face{font-family:"Source Sans 3";font-style:normal;font-weight:700;font-display:swap;src:url("../fonts/source-sans-3-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Source Sans 3";font-style:italic;font-weight:700;font-display:swap;src:url("../fonts/source-sans-3-latin-700-italic.woff2") format("woff2")}
+@font-face{font-family:"Playfair Display";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/playfair-display-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Playfair Display";font-style:italic;font-weight:400;font-display:swap;src:url("../fonts/playfair-display-latin-400-italic.woff2") format("woff2")}
+@font-face{font-family:"Playfair Display";font-style:normal;font-weight:600;font-display:swap;src:url("../fonts/playfair-display-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Playfair Display";font-style:italic;font-weight:600;font-display:swap;src:url("../fonts/playfair-display-latin-600-italic.woff2") format("woff2")}
+@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url("../fonts/playfair-display-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Playfair Display";font-style:italic;font-weight:700;font-display:swap;src:url("../fonts/playfair-display-latin-700-italic.woff2") format("woff2")}
+@font-face{font-family:"Lato";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/lato-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Lato";font-style:italic;font-weight:400;font-display:swap;src:url("../fonts/lato-latin-400-italic.woff2") format("woff2")}
+@font-face{font-family:"Lato";font-style:normal;font-weight:700;font-display:swap;src:url("../fonts/lato-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Lato";font-style:italic;font-weight:700;font-display:swap;src:url("../fonts/lato-latin-700-italic.woff2") format("woff2")}
+@font-face{font-family:"Merriweather";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/merriweather-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Merriweather";font-style:italic;font-weight:400;font-display:swap;src:url("../fonts/merriweather-latin-400-italic.woff2") format("woff2")}
+@font-face{font-family:"Merriweather";font-style:normal;font-weight:600;font-display:swap;src:url("../fonts/merriweather-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Merriweather";font-style:italic;font-weight:600;font-display:swap;src:url("../fonts/merriweather-latin-600-italic.woff2") format("woff2")}
+@font-face{font-family:"Merriweather";font-style:normal;font-weight:700;font-display:swap;src:url("../fonts/merriweather-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Merriweather";font-style:italic;font-weight:700;font-display:swap;src:url("../fonts/merriweather-latin-700-italic.woff2") format("woff2")}
+@font-face{font-family:"Merriweather Sans";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/merriweather-sans-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Merriweather Sans";font-style:italic;font-weight:400;font-display:swap;src:url("../fonts/merriweather-sans-latin-400-italic.woff2") format("woff2")}
+@font-face{font-family:"Merriweather Sans";font-style:normal;font-weight:600;font-display:swap;src:url("../fonts/merriweather-sans-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Merriweather Sans";font-style:italic;font-weight:600;font-display:swap;src:url("../fonts/merriweather-sans-latin-600-italic.woff2") format("woff2")}
+@font-face{font-family:"Merriweather Sans";font-style:normal;font-weight:700;font-display:swap;src:url("../fonts/merriweather-sans-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Merriweather Sans";font-style:italic;font-weight:700;font-display:swap;src:url("../fonts/merriweather-sans-latin-700-italic.woff2") format("woff2")}
+@font-face{font-family:"DM Serif Display";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/dm-serif-display-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"DM Serif Display";font-style:italic;font-weight:400;font-display:swap;src:url("../fonts/dm-serif-display-latin-400-italic.woff2") format("woff2")}
+@font-face{font-family:"DM Sans";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/dm-sans-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"DM Sans";font-style:italic;font-weight:400;font-display:swap;src:url("../fonts/dm-sans-latin-400-italic.woff2") format("woff2")}
+@font-face{font-family:"DM Sans";font-style:normal;font-weight:600;font-display:swap;src:url("../fonts/dm-sans-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"DM Sans";font-style:italic;font-weight:600;font-display:swap;src:url("../fonts/dm-sans-latin-600-italic.woff2") format("woff2")}
+@font-face{font-family:"DM Sans";font-style:normal;font-weight:700;font-display:swap;src:url("../fonts/dm-sans-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"DM Sans";font-style:italic;font-weight:700;font-display:swap;src:url("../fonts/dm-sans-latin-700-italic.woff2") format("woff2")}
+@font-face{font-family:"Nunito";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/nunito-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Nunito";font-style:italic;font-weight:400;font-display:swap;src:url("../fonts/nunito-latin-400-italic.woff2") format("woff2")}
+@font-face{font-family:"Nunito";font-style:normal;font-weight:600;font-display:swap;src:url("../fonts/nunito-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Nunito";font-style:italic;font-weight:600;font-display:swap;src:url("../fonts/nunito-latin-600-italic.woff2") format("woff2")}
+@font-face{font-family:"Nunito";font-style:normal;font-weight:700;font-display:swap;src:url("../fonts/nunito-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Nunito";font-style:italic;font-weight:700;font-display:swap;src:url("../fonts/nunito-latin-700-italic.woff2") format("woff2")}
+@font-face{font-family:"Nunito Sans";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/nunito-sans-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Nunito Sans";font-style:italic;font-weight:400;font-display:swap;src:url("../fonts/nunito-sans-latin-400-italic.woff2") format("woff2")}
+@font-face{font-family:"Nunito Sans";font-style:normal;font-weight:600;font-display:swap;src:url("../fonts/nunito-sans-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Nunito Sans";font-style:italic;font-weight:600;font-display:swap;src:url("../fonts/nunito-sans-latin-600-italic.woff2") format("woff2")}
+@font-face{font-family:"Nunito Sans";font-style:normal;font-weight:700;font-display:swap;src:url("../fonts/nunito-sans-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Nunito Sans";font-style:italic;font-weight:700;font-display:swap;src:url("../fonts/nunito-sans-latin-700-italic.woff2") format("woff2")}
+
+/* ---- font pairings (set font_pair in _config.yml): headings / body text ---- */
+body.fonts-fraunces    { --serif: "Fraunces", Georgia, serif;          --sans: "Source Sans 3", system-ui, sans-serif; }
+body.fonts-playfair    { --serif: "Playfair Display", Georgia, serif;  --sans: "Lato", system-ui, sans-serif; }
+body.fonts-merriweather{ --serif: "Merriweather", Georgia, serif;      --sans: "Merriweather Sans", system-ui, sans-serif; }
+body.fonts-dm          { --serif: "DM Serif Display", Georgia, serif;  --sans: "DM Sans", system-ui, sans-serif; }
+body.fonts-dm h1, body.fonts-dm h2, body.fonts-dm h3 { font-weight: 400; }
+body.fonts-nunito      { --serif: "Nunito", system-ui, sans-serif;     --sans: "Nunito Sans", system-ui, sans-serif; }
+body.fonts-nunito h1, body.fonts-nunito h2, body.fonts-nunito h3 { font-weight: 700; }
+body[class*="fonts-"] { font-family: var(--sans); }
+

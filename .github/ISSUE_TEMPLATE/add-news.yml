@@ -1,0 +1,28 @@
+name: "📰 Add news"
+description: Add one or more news items to the website.
+title: "News update"
+labels: ["site: add news"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fill this in and press **Submit new issue**. The website updates itself within a couple of minutes.
+  - type: input
+    id: season
+    attributes:
+      label: Season
+      description: e.g. "Fall 2026" or "Spring/Summer 2027". If it matches the newest season on the site, items are added to it; otherwise a new season is started at the top.
+      placeholder: Fall 2026
+    validations:
+      required: true
+  - type: textarea
+    id: items
+    attributes:
+      label: News items
+      description: |
+        One item per line (or per paragraph). Links: [link text](https://...)  Italics: *Mimulus cardinalis*
+      placeholder: |
+        Kaleb defended his dissertation! Congratulations, Dr. Goff!
+        Annabel received a [Graduate Research Fellowship](https://www.nsfgrfp.org/).
+    validations:
+      required: true

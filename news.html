@@ -1,0 +1,35 @@
+---
+layout: default
+title: News
+---
+{% assign open_n = site.news_open_seasons | default: 3 %}
+<section class="page-head">
+  <div class="wrap narrow">
+    <h1>Lab News</h1>
+    <p class="lede">The latest from the Sheth Lab. Older news is in the <a href="#archive">archive</a> below.</p>
+  </div>
+</section>
+<div class="wrap narrow">
+  {% for s in site.data.news limit: open_n %}
+  <section id="{{ s.season | slugify }}" class="news-season">
+    <h2 class="season">{{ s.season }}</h2>
+    <ul class="news-list">
+      {% for item in s.items %}<li>{{ item | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>{% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+
+  {% if site.data.news.size > open_n %}
+  <section id="archive" class="archive">
+    <h2>Archive</h2>
+    {% for s in site.data.news offset: open_n %}
+    <details id="{{ s.season | slugify }}">
+      <summary>{{ s.season }}</summary>
+      <ul class="news-list">
+        {% for item in s.items %}<li>{{ item | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>{% endfor %}
+      </ul>
+    </details>
+    {% endfor %}
+  </section>
+  {% endif %}
+</div>

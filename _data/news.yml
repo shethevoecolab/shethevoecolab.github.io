@@ -1,0 +1,266 @@
+# =====================================================================
+#  LAB NEWS
+#  - Newest season at the TOP. To add news, add a new line under "items:"
+#    of the current season, starting with  - "  and ending with  "
+#  - To start a new season, copy the 2-line header below and put it on top:
+#        - season: Spring 2027
+#          items:
+#            - "Your first news item here."
+#  - Markdown works: [link text](https://...), *italics*, **bold**
+#  - If your text contains a double quote ("), use curly quotes “ ” instead.
+#  - The home page shows the newest seasons automatically
+#    (how many is set by home_news_seasons in _config.yml).
+# =====================================================================
+
+- season: Fall 2026
+  items:
+    - "We are thrilled to welcome Juyung Yoo as our newest Ph.D. student. Juyung is developing a dissertation project related to GLORIA Great Basin!"
+    - "Michael Izzo joined the lab as an undergraduate research assistant. Welcome, Michael!"
+    - "Just as Meera had to leave, E Redick became the newest research technician for the Partridge Peaple project. E showed up during peak fitness data collection and was instrumental in helping complete field work at the end of the season!"
+    - "Thanks to a LOT of hard work by the entire Partridge Peaple team (especially Molly, E, and Annabel), we successfully completed the first field season of our massive common garden experiment. We are all excited for a short break before the second season!"
+    - "We are sad to bid farewell to Molly and E after all of their hard work on the Partridge Peaple project this year. Wishing them all the best in the future!"
+    - "Seema enjoyed giving seminars at Arkansas State University, Duke University, and Penn State. Thanks to Travis Marsico, Aeran Coughlin, and Jesse Lasky for hosting, and a special shoutout to Jill Hamilton, Jon Sweetman, and Liana Burghardt for hanging out in State College!"
+
+- season: Spring/Summer 2026
+  items:
+    - |-
+      This was a big time of comings and goings!
+
+      - Molly Bahr joined the lab as the lead field technician for the Partridge Peaple project. We are so grateful to have Molly on our team!
+      - Chloe Roberts also joined the lab as a field technician for the Partridge Peaple project. Chloe helped us set up the experiment and maintain the garden during the critical early stages of the experiment.
+      - Eve Eddy, a star senior, graduated and began a field botanist position in Alaska! We will miss Eve, but wish her all the best in her adventures out west!
+      - Lucas Albano left his postdoc position and is currently a lecturer in ecology and evolutionary biology at Stanford University. We hope he is enjoying his time in the Bay Area!
+      - Marty Kacin and Camryn Friedman, two incoming seniors from Davidson College, joined the lab this summer as REU students on the Partridge Peaple project. They developed independent projects about the effects of microhabitat properties on early-stage survival and growth in *Chamaecrista fasciculata*.
+      - Meera Butalia joined to help part time with peak-season phenology and fitness data collection on the Partridge Peaple project. We were thankful to have the extra help!
+      - Emily Cook, who did part of her dissertation research on the PERSIST project, became a postdoc in our lab in July. Emily is building integral projection models with the PERSIST data to address questions about local adaptation and maladaptation in the scarlet monkeyflower.
+      - Lillie’s NSF postdoc fellowship ended. Wishing Lillie great success in her next chapter!
+    - |-
+      We wrapped up several papers from the PERSIST project, including:
+
+      - Lydia Duran, a former undergrad in Lluvia Flores-Rentería’s lab at San Diego State University, published the work from her honors thesis in Ecology and Evolution. Congrats, Lydia!
+      - Emily Cook, a former Ph.D. student in Jeff Diez’s lab, published the work from her dissertation in the Journal of Evolutionary Biology. Way to go, Emily!
+      - Former postdoc Lucas Albano and visiting scholar Robin Bingham, along with undergraduate co-authors Sulma Correa, Catherine Laufenberg, and Cristina Payst, published their work on heat waves in the American Journal of Botany.
+    - "Former postdoc Lillie Pennington published a meta-analysis of resurrection studies in plants in the American Journal of Botany. Congrats, Lillie!"
+    - "Former postdoc Lucas Albano published two dissertation chapters on local adaptation in white clover [here](https://esajournals.onlinelibrary.wiley.com/doi/full/10.1002/ecm.70043) and [here](https://academic.oup.com/jeb/article/39/4/535/8488592). Congratulations, Lucas!"
+    - "Annabel Lewis was awarded funding from the Garden Club of America and the Botanical Society of America for her dissertation research on tradeoffs between growth, defense, and reproduction across the geographic range of *Chamaecrista fasciculata*. Many congrats, Annabel!!!"
+    - "Former PERSIST field technician MC Moazed began a position as Habitat Programs Manager for the Resource Conservation District of Greater San Diego County. Nice work, MC!!!"
+    - "Former summer undergrad field assistant Malia Reiss was accepted into a Ph.D. program at Scripps Institution of Oceanography."
+    - "Former scarlet monkeyflower demography field tech Sahalie Pittman was accepted into an M.S. program with Daniel Laughlin at the University of Wyoming."
+    - "Thanks to a LOT of hard work by the entire Partridge Peaple team (Molly, Chloe, Annabel, Everett, and Eve, along with our collaborators outside of NC State), we successfully set up our research plots and planted seeds for the first year of our massive common garden experiment."
+    - "Under Annabel’s leadership, our lab led another successful outreach activity about how adaptation and dispersal allow plant populations to cope with climate change at this year’s Reach For the Stars! Be a Star! STEM and Resource Fair for K-12 Students with Disabilities, Family and Friends on the NC State campus. Thanks to everyone from the lab who participated!"
+    - "Thanks to the exceptional field coordination by Kaleb and the hard work of many volunteers, we contributed to GLORIA Great Basin surveys in the White Mountains and Mount Langley. Kaleb, Seema, and Juyung (incoming Ph.D. student) were thrilled to interact with GLORIA Great Basin’s fourth cohort of Peak Opportunity Fellows in the White Mountains in July."
+    - "Seema and [Amy Angert](https://angert.github.io/index.html) kicked off the third year of demographic data collection across the range of scarlet monkeyflower through their joint NSF LTREB grant. Post-bacs Samson Janse and Mairin Boshoven conducted most of the field work."
+
+- season: Summer/Fall 2025
+  items:
+    - "Olivia Wilborn-Pilotte, a former undergrad in Jeff Diez’s lab at the University of Oregon, published the work from her honors thesis in AoB Plants. Congrats, Olivia!"
+    - "Thanks to the exceptional field coordination by Kaleb and the hard work of many volunteers, we contributed to GLORIA Great Basin surveys in the White Mountains and Dunderberg. Kaleb and Seema were thrilled to interact with GLORIA Great Basin’s third cohort of Peak Opportunity Fellows in the White Mountains in July."
+    - "Seema and [Amy Angert](https://angert.github.io/index.html) kicked off the second year of demographic data collection across the range of scarlet monkeyflower through their joint NSF LTREB grant. Post-bacs Sahalie Pittman and Kyla Schmitt conducted most of the field work."
+    - "Lucas, Seema, and our wonderful collaborators completed the third and final field season for the PERSIST project. We are excited to focus our energies on data cleaning and analyses!"
+    - "Everett Strain and Anika Vaidya joined the lab as our two newest undergraduate researchers. Welcome, Everett and Anika!"
+    - "Lucas and Seema had a great visit to University of Wisconsin - Madison to work on a PERSIST manuscript with Chris Muir. We also had a blast interacting with the Muir lab!"
+    - "Through his participation in the seventh International Plant Functional Traits Course, Kaleb coauthored the following publication: Halbritter, A.H., Vandvik, V., Bison, N.N., Goff, K.A. et al. Plant traits and associated ecological data from Afromontane grasslands of Maloti-Drakensberg, South Africa. Sci Data 12, 1778 (2025). [https://doi.org/10.1038/s41597-025-06045-x](https://doi.org/10.1038/s41597-025-06045-x)"
+
+- season: Spring/Summer 2025
+  items:
+    - "We had lots of fun interacting with [Emily Josephs](https://josephslab.github.io/) during her GGA seminar at NC State. Thanks to the [Guerrero Lab](https://www.rguerrer.org/) for hosting!"
+    - "Lucas Albano received a Global One Health Postdoctoral Award to mentor undergraduate Cristina Payst through an independent project investigating the evolution of plant-herbivore interactions in our PERSIST common gardens. Congratulations, Lucas!!!"
+    - "Lucas gave an EvoGen seminar at NC State. Thanks to [Caiti Heil](https://www.heillab.com/) for organizing!"
+    - "Kaleb and Lucas were selected to serve on the 2025-2027 Botanical Society of America Early Career Advisory Board."
+    - "Eve Eddy joined the lab as our newest undergraduate research assistant. Welcome to the lab, Eve!"
+    - "Kaleb’s first dissertation chapter has been published in Ecosphere. You can read it [here](https://esajournals.onlinelibrary.wiley.com/doi/full/10.1002/ecs2.70197), or listen to Kaleb reading it [here](https://kalebgoff.bandcamp.com/album/limited-directional-change-in-mountaintop-plant-communities-over-19-years-in-western-north-america)!"
+    - "Seema had a blast at the [Cologne Spring Meeting 2025](https://colognespringmeeting.uni-koeln.de/) on “Plant Ecological Genetics” in Germany. Special thanks to [Juliette de Meaux](https://ag-demeaux.botanik.uni-koeln.de/) and all the organizers for the invitation, and [Elena Hamann](https://www.plantecoevo.hhu.de/en/) for the hospitality and good company! An added bonus was getting to meet up with former NC State colleague [Bonnie Blaimer](https://blaimerlab.weebly.com/) and family afterwards!"
+    - "Kaleb won an NC State CALS Sebastian Award for Excellence in Teaching, 2024 - 2025 as TA for an ecological field-methods survey course, and a CALS Outstanding Scholar Award! Very well-deserved!"
+    - "Eve is working as a Summer Botany Field Technician for the Housman Lab at Wichita State University collecting data on the effects of different grazing regimes on plant heterogeneity. She is focusing on improving biodiversity for plant, insect, and bird communities on Conservation Reserve Program land by improving management practices."
+    - "Mataeus Funderburk presented his Honors thesis research at the Undergraduate Research and Creativity Symposium. This work included background, methods, results, and future steps of Mataeus’s research on Venus flytraps."
+    - "Mataeus will begin his Ph.D. with [Kadeem Gilbert](https://www.kadeemgilbert.com/) in the Department of Plant Biology at Michigan State University in Fall 2025, and was awarded a prestigious 5-year University Distinguished Fellowship. Many congrats, Mataeus!!!"
+    - "Seema gave a seminar to the EEOB group at UNC. Thanks to [Eric Riddell](https://ecophysiology.org/) for hosting!"
+    - "Under the leadership of Annabel, Kaleb, and Cristina, the Sheth lab led an activity about how adaptation and dispersal allow plant populations to cope with climate change at the Reach For the Stars! Be a Star! STEM and Resource Fair for K-12 Students with Disabilities, Family and Friends on the NC State campus. There were over 800 attendees at this event, which is part of the Catalyst Program associated with The Science House at NC State."
+    - "Catherine Laufenberg completed her Senior Capstone project under the excellent mentorship of Kaleb, and presented her findings in the Plant Biology Undergraduate Research Symposium and the Applied Ecology Undergraduate Research Symposium."
+    - "Catherine Laufenberg received the NC State Award for Outstanding Academic Achievement in Plant Biology from NC State’s Department of Plant and Microbial Biology, and the Richard L. Blanton Honors Capstone Award from NC State’s University Honors Program. Amazing job, Catherine!!!"
+    - "Catherine Laufenberg and Mataeus Funderburk graduated. We’ll miss them both, but wishing them all the best in their new chapters!!!"
+    - "Catherine Laufenberg began a position as Plant Conservation Technician at the North Carolina Botanical Garden in May!"
+    - "Former post-bac technicians Derek Delong and Maggie Evans were accepted to graduate school at Marquette University and will begin in Fall 2025. Congrats to both!"
+    - "Lucas and Cristina participated in early-season physiological data collection for the PERSIST project."
+
+- season: Fall 2024
+  items:
+    - "Annabel Lewis joined as our newest PhD student. We are so excited to have a new student in the lab!"
+    - "Many congratulations to Annabel on receiving a prestigious [Goodnight Fellowship](https://grad.ncsu.edu/goodnight-doctoral-fellowship/), a competitive 5-year funding award, along with a Provost’s Doctoral Fellowship and a University Graduate Fellowship!"
+    - "Mataeus Funderburk spent the semester studying abroad in Quito, Ecuador. He traveled to several cities and regions of Ecuador, including the Galapagos Islands, Otavalo, Quilotoa, Centro Histórico, Cotopaxi, Mindo, Tandayapa, Baños de Agua Santa, and Mitad del Mundo. He also took several art courses, such as ceramics and botanical illustration, met new people, and ate great food."
+    - "With tons of help from collaborators, Lucas and Seema completed fitness data collection for the PERSIST project."
+    - "Seema and [Amy Angert](https://angert.github.io/index.html) kicked off the first year of demographic data collection across the range of scarlet monkeyflower through their joint NSF LTREB grant. Post-bacs Derek Delong and Maggie Evans conducted most of the field work."
+    - "Kaleb received the inaugural GLORIA Great Basin Graduate Research Fellowship, which will provide full support for the remaining two years of his Ph.D. Way to go, Kaleb!"
+    - "HUGE congrats to Cristina Payst for being accepted into the inaugural Global One Health Scholars Program!!! This is a prestigious and competitive program (read more about it [here](https://provost.ncsu.edu/global-one-health-academy/2024/08/19/announcing-the-global-one-health-scholars-program/)) that involves several interdisciplinary opportunities and studying abroad in the Czech Republic this summer."
+    - "Seema gave a seminar at Appalachian State University. Many thanks to Ashley Shaw Adams for hosting!"
+    - "Kaleb Goff and Lucas Albano participated in the BSA virtual symposium on Climate Change. You can watch Lucas’s seminar [here](https://www.youtube.com/watch?v=HjG17gpz2gc&list=PLA_OThHI6cHeuVsJcGH7OgtHeMXMIFXwi&index=3) and Kaleb’s [here](https://www.youtube.com/watch?v=AlYQrYM9OAo)!"
+    - "Sulma Correa graduated, and is now working as a Regulatory Compliance Scientist/ Plant Biologist at Environmental Medicine, Inc."
+
+- season: Spring/Summer 2024
+  items:
+    - "Robin Bingham, a professor at Western Colorado University funded through an ROA supplement to our NSF PERSIST award, spent her sabbatical with us and completed data collection for an experiment studying evolutionary responses to heat waves in scarlet monkeyflower."
+    - "Seema gave a seminar at the Chicago Botanic Garden through the Graduate Program in Plant Biology and Conservation. Many thanks to Ph.D. students Emma Fetterly and Fernando Rocha Vento for hosting!"
+    - "We enjoyed co-hosting Nick Kortessis with the Petry Lab during his PMB seminar at NC State. It’s great to have Nick just down the road from us!"
+    - "Lucas Albano joined the lab as a postdoc on the PERSIST project. Welcome, Lucas!"
+    - "Congrats to PHD CANDIDATE Kaleb Goff on passing his prelims!"
+    - "Undergraduate Sulma Correa presented in the Plant Biology Undergraduate Research Symposium. Excellent job, Sulma!"
+    - "Lucas Albano gave a talk at the Evolution meeting in Montreal (Title: Adaptation to biotic and abiotic environmental variation in a cosmopolitan plant)"
+    - "Mataeus Funderburk completed data collection for his honors thesis research on salinity tolerance in Venus flytraps in collaboration with Bill Morris, Natalie Kerr, and Aeran Coughlin at Duke University."
+    - "Catherine Laufenberg received a Chilton Undergraduate Research Award from the Department of Plant and Microbial Biology at NC State. Nice work, Catherine!"
+    - "Cristina Payst participated in a Summer REU program with the Ramirez Lab at La Selva Biological Station in Costa Rica"
+    - "Lucas participated in early-season physiological data collection for the PERSIST project."
+    - "Seema presented findings from the first field season of PERSIST at the virtual American Society of Naturalist’s Vice Presidential Symposium on Quantifying organismal function through time to detect ecological and evolutionary responses to global change. You can watch the talk here."
+    - "Thanks to the exceptional field coordination by Kaleb and the hard work of many volunteers, we contributed to GLORIA Great Basin surveys in Death Valley National Park, Great Basin National Park, and the White Mountains."
+    - "Kaleb and Seema were thrilled to interact with GLORIA Great Basin’s second cohort of Peak Opportunity Fellows in the White Mountains in July."
+
+- season: Fall 2023
+  items:
+    - "Mataeus Funderburk received a Spring 2024 Project Supply Grant with the Office of Undergraduate Research for his honors thesis research examining salinity tolerance of populations of Venus flytrap. Way to go, Mataeus!!!"
+    - "Current undergrad Mataeus Funderburk was admitted into the TRIO Ronald E. McNair Scholars Program at NC State University. Congrats, Mataeus!"
+    - "We welcomed three new undergraduates to the lab: Cristina Payst, Catherine Laufenberg, and Sulma Correa! They will be working on various research projects, including GLORIA Great Basin and PERSIST."
+    - "Under the leadership of Susana Wadgymar's lab, we completed seed collections across the range of the partridge pea (*Chamaecrista fasciculata*) for our new Partridge Peaple project!"
+    - "Ph.D. student Kaleb Goff is participating in the 7th International Plant Functional Traits Course in Drakensberg, South Africa. Way to go, Kaleb!!!"
+    - "Seema spent over a month collecting fitness data in common gardens in California and Oregon near the northern edge, center and southern range edge of the scarlet monkeyflower for the PERSIST project. Thanks to lots of help from our collaborators, we had a very successful first field season!"
+    - "Seema participated in a workshop on climate-demography relationships at Rice University in Houston, Texas. Special thanks to Tom Miller and Jenn Williams for organizing such a fun and inspiring working group!"
+
+- season: Spring/Summer 2023
+  items:
+    - "Current undergrad Mataeus Funderburk was accepted into an REU program in Naomi Pierce's lab at Harvard University, where he spent this past summer. Congrats, Mataeus!"
+    - "Former undergrad Daisy Ryan completed her M.S. at Appalachian State University, and is now a GIS Technician at Bolton and Menk, Inc. in Raleigh. We are excited that Daisy will be nearby again!"
+    - "Sophie Meng completed her undergrad studies this past spring and began a position as Plant Conservation Technician at the North Carolina Botanical Garden! Nice work, Sophie!!!"
+    - "Former undergrad Emma Wilson's work on seagrass has been published through NC State's Extension website. Well done, Emma!!!"
+    - "Under the leadership of Susana Wadgymar's lab, we are gearing up to begin seed collections across the range of the partridge pea (*Chamaecrista fasciculata*) for our new Partridge Peaple project!"
+    - "Some of our former undergrads/post-bacs have recently begun or will begin graduate studies soon! Congrats to all!!! Mia Wiegmann will begin medical school at University of North Carolina's School of Medicine this fall. Emily Powell will begin a Ph.D. program in Plant Breeding, Genetics and Genomics at the University of Georgia this fall. Natalie Gold began an M.S. in the Dept. of Crop and Soil Sciences at NCSU this past January. Magdalene Lo will begin an M.S. with Dena Grossenbacher at California Polytechnic State University this fall."
+    - "Thanks to Kaleb's awesome field coordination, our GLORIA Great Basin field surveys went smoothly this year, and the wildflowers put on quite a show. We especially enjoyed welcoming the inaugural cohort of Peak Opportunity Fellows to participate in surveys in the White Mountains."
+    - "Ph.D. student Kaleb Goff received a Global Change Fellowship from the Southeast Climate Adaptation Science Center and a White Mountain Research Center Mini-grant. Way to go, Kaleb!!!"
+    - "Seema spent the spring semester setting up common gardens in California and Oregon near the northern edge, center and southern range edge of the scarlet monkeyflower for the PERSIST project. Thanks to lots of help from our collaborators, we put >14,000 seedlings into the ground, and our collaborators have been busy this summer collecting data on physiology and phenology in these gardens!"
+    - "With Amy Angert, we received an NSF LTREB award to continue collecting long-term demographic data in 21 populations across the geographic range of the scarlet monkeyflower. We will use these data to understand population persistence and adaptation under climate change."
+    - "Seema had super fun seminar visits to the Department of Plant Biology at the Carnegie Institution for Science and the Department of Biology at Utah State University in April. Many thanks to Laura Leventhal and Cathy Rushworth for hosting!"
+    - "Kaleb gave a fabulous virtual talk through the White Mountain Research Center's lecture series. You can check out a recording of his talk here!"
+    - "In January, we welcomed MC Moazed as a remote field technician leading field efforts for the PERSIST project! We are so thankful to have MC on board!"
+    - "Seema enjoyed sharing our research about species ranges in a changing world with the New Hope Audubon Society at their monthly meeting at the North Carolina Botanical Garden in December."
+
+- season: Fall 2022
+  items:
+    - "Kaleb was accepted into the KIETS Climate Leaders Program. Through this program, Kaleb and Seema will work with Meagan Oldfather at the North Central Climate Adaptation Science Center to study the long-term effects of climate change on alpine plant communities in California and Nevada. Congrats, Kaleb!"
+    - "Seema had a blast during an in-person visit to the Department of Biology at Wake Forest University. Thanks so much to Nick Kortessis for hosting!"
+    - "Kaleb, along with other PMB and Applied Ecology graduate students, led our lab's exhibit at the NC Museum of Natural Sciences Darwin Day again this year. We enjoyed another beautiful day teaching kids about how plant populations cope with climate change by moving or evolving."
+    - "Emma Vtipilthorpe began a position as Research Associate at Invaio Sciences. Congratulations, Emma!!!"
+    - "Undergrad Mataeus Funderburk joined the lab in Fall 2022. Welcome, Mataeus!"
+    - "With lead PI Jill Anderson and co-PIs Megan DeMarche, Susana Wadgymar, Emily Josephs, and Jenny Cruse-Sanders, we received a National Science Foundation Organismal Response to Climate Change grant to integrate evolutionary and migratory potential of *Chamaecrista fasciculata* into forecasts of range-wide population dynamics under climate change. We are recruiting a graduate student to work on this NSF-funded project."
+    - "New meta-analysis led by Matt Sasaki and Brian Cheng, with several co-authors from the Research Coordinated Network for Evolution in Changing Seas, is out in *Nature Climate Change*."
+    - "New paper co-led by former lab manager Aeran Coughlin and former post-doc Rachel Wooliver is out in *Ecology and Evolution*."
+    - "Seema had a fantastic scouting trip for PERSIST. It was great to meet with new collaborators and check out potential sites for our scarlet monkeyflower common gardens!"
+    - "Kaleb had a fun and successful field season collecting functional trait data on alpine plants with UC Davis undergrad Malia Reiss and Seema! Kaleb also crushed his first field season as Gloria Great Basin field coordinator, and successfully completed surveys in the White Mountains and the Carson Range!"
+    - "New review led by Susana Wadgymar and Jill Anderson, with co-authors Megan DeMarche and Emily Josephs, is out in *Annual Review of Ecology, Evolution, and Systematics*."
+
+- season: Spring 2022
+  items:
+    - "Kaleb received graduate student research awards from the Botanical Society of America, California Native Plant Society, Northern California Botanists, and the White Mountain Research Center for a total of $4500 for conducting field research for his dissertation work in the alpine. Congrats, Kaleb!"
+    - "Our review paper on the ability of species distribution models to predict population parameters, led by Julie Lee-Yaw with co-authors Jenny McCune and Sam Pironon, won runner-up for *Ecography*'s E4 award. Check out the video abstract here!"
+    - "Seema had a blast during an in-person visit to the Department of Plant Biology at the University of Georgia, along with a virtual visit to the University of Toronto Mississauga's Biology Department. Thanks so much to the UGA Plant Biology and UTM graduate students for hosting!"
+    - "Many congrats to Kaleb on receiving an Honorable Mention on his NSF Graduate Research Fellowship Program application!"
+    - "In May, Seema participated in the Evolution and Long-Term Ecology (Evo-LTER) working group at the beautiful Sevilleta Field Station in the high desert of New Mexico."
+    - "Undergrad Sophie Meng joined the lab this semester. Welcome, Sophie!"
+    - "With co-PIs Chris Muir, Lluvia Flores-Rentería, Jay Sexton, and Jeff Diez, we received our very first National Science Foundation grant to study evolutionary rescue across the geographic range of the scarlet monkeyflower. We are recruiting a graduate student to work on this NSF-funded project."
+    - "New paper led by former postdoc Rachel Wooliver, with co-authors Emma Vtipilthorpe and Mia Wiegmann, is out in *AoB Plants*."
+    - "New paper led by former M.S. student Aleah Querns, with co-authors Rachel Wooliver and Mario Vallejo-Marín, is out in *Evolution Letters*."
+    - "New paper resulting from a collaboration with Jill Preston is out in *Molecular Ecology*."
+
+- season: Fall 2021
+  items:
+    - "Kaleb Goff's undergraduate research (in collaboration with Cormac Del Rio and Kathleen Kay) has been published in the *American Journal of Botany*. Congrats, Kaleb!"
+    - "Kaleb, along with new PMB faculty member Will Petry, former lab manager Aeran Coughlin, and Seema, led our lab's exhibit at the NC Museum of Natural Sciences Darwin Day this year. We enjoyed a beautiful day teaching kids about how plant populations cope with climate change by moving or evolving."
+    - "Our first paper resulting from the Research Coordinated Network for Evolution in Changing Seas has been published in *Proceedings of the Royal Society B*! A special shoutout to Jordanna Barley and Morgan Kelly for leading the charge!"
+    - "Seema had a blast during virtual visits to the University of Tennessee, Knoxville and CU Boulder. Thanks so much to the Gaoue and Emery labs for hosting!"
+    - "Undergrads Emily Powell and Emma Wilson joined the lab this semester. Welcome, Emma and Emily!"
+    - "Seema met up with the Angert lab to do some demographic surveys of *Mimulus cardinalis*, and re-collected seeds from northern, central, and southern populations for ongoing resurrection studies of evolutionary responses to recent climate change."
+    - "Kaleb and Seema participated in GLORIA Great Basin surveys in the White Mountains and Sierra Nevada this summer. It was great to get back into the field!"
+
+- season: Summer 2021
+  items:
+    - "Congrats to Mia Wiegmann, Daisy Ryan, and Devin Adas on finishing their undergraduate studies and graduating from NCSU!!!"
+    - "Mia Wiegmann has begun a Certified Nursing Assistant position in the surgical intensive care unit at Duke Hospital. Congrats, Mia!!!"
+    - "Emma Vtipilthorpe received graduate student research awards from the Torrey Botanical Society, the Botanical Society of America, and the North Carolina Native Plant Society. Way to go, Emma!!!"
+    - "Honorary lab member Sam Flake successfully defended his dissertation. Sam will begin a remote postdoc with Rob Scheller at NCSU."
+    - "We are excited to welcome Kaleb Goff to the lab as a Ph.D. student in Fall 2021. Kaleb will be working on questions related to alpine community ecology, in part using data from Gloria Great Basin."
+    - "'Tis the season for grad school admissions! In Fall 2021, Aeran Coughlin will begin a Ph.D. in Justin Wright's lab at Duke, Daisy Ryan will begin a master's with Mike Madritch at Appalachian State, and Brooke Caldwell will pursue a master's with Diana Tomback at CU Denver. Congrats to all 3!!!"
+
+- season: Spring 2021
+  items:
+    - "Erin Coughlin's master's thesis research has been published in Restoration Ecology. Congrats, Erin!"
+    - "Emma Vtipil's undergraduate honors thesis work is on Early View in Ecology and Evolution. Emma worked tirelessly towards getting this work published while doing a non-thesis Master's in our lab."
+
+- season: Fall 2020
+  items:
+    - "Erin Coughlin's master's thesis research has been accepted for publication in Restoration Ecology. Congrats, Erin!"
+    - "Emma Vtipil's undergraduate honors thesis work is on Early View in Ecology and Evolution. Emma worked tirelessly towards getting this work published while doing a non-thesis Master's in our lab."
+    - "Emma Vtipil has joined the lab as our very first PhD student. Emma is also a fellow in the Genetics and Genomics Scholars program."
+    - "Aleah Querns accepted a Ph.D. position in Allison Louthan's lab at Kansas State University. She heads to the prairies of Kansas in January 2021!"
+
+- season: Summer 2020
+  items:
+    - "Aleah accepted a Ph.D. position in Allison Louthan's lab at Kansas State University. She heads to the prairies of Kansas in January 2021!"
+    - "Aleah Querns won Best Graduate Student Poster in Ecology at Botany 2020. Way to go, Aleah!"
+    - "Aleah Querns successfully defended her master's thesis comparing thermal performance curves of native and invasive populations of *Mimulus guttatus*. Congrats, Aleah!"
+    - "Rachel Wooliver began a postdoc position with Sindhu Jagadamma in the Biosystems Engineering & Soil Science department at the University of Tennessee on a USDA-funded project exploring impacts of crop diversity on soil health and resilience to climate change. Congrats, Rachel!"
+    - "Rachel Wooliver's paper investigating the evolution of thermal performance curves in response to recent climate change across the geographic range of scarlet monkeyflower is on early view in *Evolution*."
+    - "Rachel and Aleah presented their work at Botany 2020 in July. Rachel received a postdoctoral travel award to support her virtual attendance!"
+
+- season: Spring 2020
+  items:
+    - "Emma Vtipil completed a non-thesis master's degree, and we are thrilled that she will be joining the lab as our first Ph.D. student in the fall!"
+    - "Our Tansley review on determinants of range size in plants, with co-authors Naia Morueta-Holme and Amy Angert, has been published in *New Phytologist*"
+
+- season: Fall 2019
+  items:
+    - "Rachel, Aleah, Emma, and Seema traveled to the Southeastern Population Ecology and Evolutionary Genetics meeting in Clemson, South Carolina. Congrats to Emma on winning 2nd place for best grad student poster!"
+    - "Many congrats to undergrad extraordinaire Brooke Caldwell on graduating this fall! We are happy she'll continue to work in the lab next semester."
+    - "Seema had a blast giving seminars at Kellogg Biological Station, Duke, and Tulane! Thanks to the Fitzpatrick, Morris, and Ferris labs for hosting!"
+    - "The Sheth Lab participated in Darwin Day at the NC Museum of Natural Sciences. We made a hopscotch game to teach kids about how evolution and range shifts can help species cope with climate change."
+    - "At VERY long last, we have completed pollinations for our resurrection study involving northern, central, and southern populations of *Mimulus cardinalis*. Mad props to Erin, Rachel, Emma, and Mia for all of their efforts!"
+    - "Erin has been busy conducting tons of growth trials on the *Mimulus ringens* seeds we collected"
+    - "Aleah’s thesis project is in full swing to test whether invasive vs. native genotypes of *Mimulus guttatus* differ in their plastic responses to temperature"
+    - "Our very first publication with GLORIA Great Basin is on early view in American Journal of Botany"
+    - "Our paper led by Meagan Oldfather on range edges in heterogeneous environments is on early view in Global Change Biology"
+    - "Our Tansley review on determinants of range size in plants, with co-authors Naia Morueta-Holme and Amy Angert, has been accepted for publication in New Phytologist"
+
+- season: Summer 2019
+  items:
+    - "Rachel completed her thermal performance experiment and presented the results at the International Biogeography Society meeting in Quito"
+    - "Aleah began her experiment to compare plasticity of native and invasive genotypes of *Mimulus guttatus*"
+    - "Emma joined the lab as a non-thesis master's student"
+    - "Aleah and Emma were awarded travel grants from the American Society of Naturalists to attend the SEPEEG meeting at Clemson University"
+    - "Erin planned and completed seed collections across the latitudinal range of *Mimulus ringens*"
+    - "Two new undergrads, Brooke Caldwell and Mariah Kidd, joined the lab"
+    - "Rachel successfully cultured leaf endophytes from *Mimulus cardinalis* and *Mimulus ringens* to study their role in conferring stress tolerance"
+    - "Seema did field work with GLORIA Great Basin in the White Mountains of California"
+    - "Seema, along with Meagan Oldfather and Dena Grossenbacher, organized a colloquium on Dynamics and Demography of Alpine Islands at the Botany meeting in Tucson"
+    - "Seema participated in the Evolving Seas Synthesis Workshop at Shoals Marine Lab"
+    - "We had papers accepted in *Evolution*, *American Journal of Botany*, and *Global Change Biology*!"
+
+- season: Spring 2019
+  items:
+    - "Emma Vtipil has been accepted as a non-thesis Master's student in the Department of Plant & Microbial Biology at NCSU. We feel so very fortunate to have Emma join the lab as a graduate student in Fall 2019!"
+    - "We are thrilled to welcome our new lab manager, Erin Coughlin, to our team!"
+    - "Rachel Wooliver's review paper is out in Functional Ecology. Read the full paper here, and a summary here. Congrats, Rachel!"
+    - "Congrats to Emma Vtipil and Natalie Gold on graduating from NCSU! Emma will begin a non-thesis Master's program in our lab in the fall, and Natalie has joined Eurofins CEI, an asbestos testing lab in Cary, as a PCM and Mold Analyst."
+    - "Emma Vtipil received awards for Outstanding Senior in Scholarship for both the Department of Plant & Microbial Biology and the College of Agricultural and Life Sciences here at NCSU. Congrats on these well-earned awards, Emma!"
+
+- season: Fall 2018
+  items:
+    - "Rachel's Journal of Ecology paper on the role of soil fungi in plant responses to soil nitrogen was selected as Editor's Choice. Congrats, Rachel!"
+    - "Seema had a wonderful visit to the Department of Plant Biology at the University of Vermont. Many thanks to Jill Preston's lab for hosting!"
+    - "New paper in *Evolution* with Mason Kulbaba, Rachel Pain, and Ruth Shaw: Expression of additive genetic variance for fitness in a population of partridge pea in two field sites"
+    - "Seema had a blast participating in the Green Life Sciences Symposium at the University of Michigan. Kudos to Gina Baucom and the other organizers for putting together an amazing and diverse lineup of presenters!"
+    - "We are so excited to welcome Aleah Querns, the lab's very first graduate student!"
+    - "Dr. Rachel Wooliver joined the lab as a postdoctoral research associate. We are thrilled to welcome Rachel to the lab!"
+
+- season: Spring 2018
+  items:
+    - "Emma Vtipil has been awarded a Chilton Undergraduate Research Award through NCSU's Dept. of Plant & Microbial Biology for her honors thesis research on the evolution of flowering time in response to climate change in the scarlet monkeyflower. Huge congrats to Emma on receiving this prestigious scholarship!"
+    - "Seema had a wonderful visit with the EEBio group at the University of Virginia. A special thanks to Galloway Lab postdoc Matt Koski for being such an excellent host!"
+    - "Aleah Querns will be beginning a Master's degree in the lab this fall. We are excited to welcome our very first graduate student!"
+    - "Seema gave a seminar in the Forestry and Environmental Resources Department here at NCSU. It was great to interact with Tom Gower and the amazing group of new assistant professors in the department."
+    - "We are lucky to have three stellar undergraduate researchers working in the lab: Emma Vtipil, Collin Yurish, and Mia Wiegmann!"
+    - "Seema, along with co-author and range limits extraordinaire Amy Angert, published a new paper in *PNAS*: Demographic compensation does not rescue populations at a trailing range edge"

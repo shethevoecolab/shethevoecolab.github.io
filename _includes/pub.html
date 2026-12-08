@@ -1,0 +1,17 @@
+{% assign pub = include.pub %}{% if pub.link %}{% assign pub_url = pub.link %}{% elsif pub.doi %}{% assign pub_url = pub.doi | prepend: "https://doi.org/" %}{% else %}{% assign pub_url = nil %}{% endif %}
+<li class="pub{% if pub.cover and include.compact != true %} has-cover{% endif %}">
+  {% if pub.cover and include.compact != true %}<a class="pub-cover" href="{{ '/assets/img/covers/' | append: pub.cover | relative_url }}" title="Featured on the journal cover"><img src="{{ '/assets/img/covers/' | append: pub.cover | relative_url }}" alt="{{ pub.journal }} cover featuring this paper" loading="lazy"></a>{% endif %}
+  <div class="pub-text">
+  <p class="pub-title">{% if pub_url %}<a href="{{ pub_url }}">{{ pub.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</a>{% else %}{{ pub.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% endif %}</p>
+  <p class="pub-authors">{{ pub.authors | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
+  <p class="pub-venue"><em>{{ pub.journal }}</em>{% if pub.details %} {{ pub.details }}{% endif %}{% if include.show_year %} · {{ pub.year }}{% endif %}</p>
+  {% unless include.compact %}
+  <p class="pub-links">
+    {% if pub_url %}<a class="pill" href="{{ pub_url }}">Paper</a>{% endif %}
+    {% if pub.data %}<a class="pill" href="{{ pub.data }}">Data</a>{% endif %}
+    {% if pub.code %}<a class="pill" href="{{ pub.code }}">Code</a>{% endif %}
+    {% for extra in pub.other %}<a class="pill" href="{{ extra.url }}">{{ extra.label }}</a>{% endfor %}
+  </p>
+  {% endunless %}
+  </div>
+</li>

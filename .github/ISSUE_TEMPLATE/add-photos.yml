@@ -1,0 +1,48 @@
+name: "📷 Add photos"
+description: Add photos to the Photos page and/or the Research-page slideshow.
+title: "New photos"
+labels: ["site: add photos"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Drag your photos into the box below and type a caption **on the line under each photo**.
+        Then press **Submit new issue**. The photos are resized automatically, and the website updates within a couple of minutes.
+  - type: textarea
+    id: photos
+    attributes:
+      label: Photos and captions
+      description: |
+        Drag photos in (or paste them). Under each one, type its caption. Species names in *asterisks* become italic.
+      placeholder: |
+        (drag a photo here)
+        Kaleb and Lucas setting up the common garden at Mason Farm
+        (drag another photo here)
+        *Mimulus cardinalis* in flower, Sierra Nevada
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where should they go?
+      multiple: true
+      options:
+        - Photos page
+        - Research-page slideshow
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Photos page section
+      description: Only used if you chose "Photos page".
+      options:
+        - Lab life
+        - Research & outreach
+        - Monkeyflowers & other Phrymaceae
+  - type: input
+    id: year
+    attributes:
+      label: Year (optional)
+      description: Photos with a year appear under that year's heading on the Photos page.
+      placeholder: "2026"

@@ -1,0 +1,8 @@
+{% capture ph_path %}/assets/img/photos/{{ include.ph.file }}{% endcapture %}{% assign ph_file = site.static_files | where: "path", ph_path | first %}{% if ph_file %}{% assign cap = include.ph.caption | markdownify | remove: "<p>" | remove: "</p>" | strip %}{% if include.section.captions == "none" and include.ph.show_caption != true %}{% assign cap = "" %}{% endif %}
+<figure>
+  <a href="{{ ph_path | relative_url }}" class="lightbox-link" data-caption="{{ cap | escape }}">
+    <img src="{{ ph_path | relative_url }}" alt="{{ include.ph.caption | remove: '*' | escape }}" loading="lazy">
+  </a>
+  {% if cap != "" %}<figcaption>{{ cap }}</figcaption>{% endif %}
+</figure>
+{% endif %}

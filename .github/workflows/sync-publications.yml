@@ -1,0 +1,45 @@
+# Checks ORCID every Monday for new papers (and their data/code) and opens a
+# pull request with the changes. Nothing goes live until you merge it.
+# You can also run it any time: Actions tab -> "Check for new publications" -> Run workflow.
+name: Check for new publications
+
+on:
+  schedule:
+    - cron: "17 11 * * 1"     # Mondays, ~6-7am Eastern
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - name: Look for new publications
+        env:
+          SUMMARY_FILE: ${{ runner.temp }}/summary.md
+        run: |
+          python tools/sync_publications.py
+          if [ -f "$SUMMARY_FILE" ]; then
+            {
+              echo 'PR_BODY<<EOF'
+              cat "$SUMMARY_FILE"
+              echo 'EOF'
+            } >> "$GITHUB_ENV"
+          fi
+      - name: Open a pull request
+        if: env.PR_BODY != ''
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: auto/publication-updates
+          delete-branch: true
+          title: "New publications found"
+          commit-message: "Add new publications from ORCID"
+          body: ${{ env.PR_BODY }}
+          add-paths: _data/publications.yml

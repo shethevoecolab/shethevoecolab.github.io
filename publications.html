@@ -1,0 +1,36 @@
+---
+layout: default
+title: Publications
+scripts: true
+---
+{% assign pubs = site.data.publications %}
+{% assign by_year = pubs.published | group_by: "year" %}
+<section class="page-head">
+  <div class="wrap">
+    <h1>Publications</h1>
+    <p class="lede">*please e-mail me at <a href="mailto:{{ site.email }}">{{ site.email }}</a> to request pdfs</p>
+    <div class="pub-tools">
+      <input type="search" id="pub-filter" placeholder="Filter by title, author, journal, or species…" aria-label="Filter publications">
+      <nav class="jump years" aria-label="Years">
+        {% if pubs.preprints.size > 0 %}<a href="#preprints">Preprints</a>{% endif %}
+        {% for y in by_year %}<a href="#y{{ y.name }}">{{ y.name }}</a>{% endfor %}
+      </nav>
+    </div>
+  </div>
+</section>
+
+<div class="wrap pubs">
+  {% if pubs.preprints.size > 0 %}
+  <section class="year-group" id="preprints">
+    <h2 class="year">Preprints</h2>
+    <ul class="pub-list">{% for p in pubs.preprints %}{% include pub.html pub=p show_year=true %}{% endfor %}</ul>
+  </section>
+  {% endif %}
+  {% for y in by_year %}
+  <section class="year-group" id="y{{ y.name }}">
+    <h2 class="year">{{ y.name }}</h2>
+    <ul class="pub-list">{% for p in y.items %}{% include pub.html pub=p %}{% endfor %}</ul>
+  </section>
+  {% endfor %}
+  <p id="pub-empty" class="note" hidden>No publications match that filter.</p>
+</div>

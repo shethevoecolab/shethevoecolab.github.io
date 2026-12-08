@@ -1,0 +1,549 @@
+# =====================================================================
+#  PEOPLE  (one list for everyone; current members first is tidiest)
+#
+#  ADD SOMEONE: copy an entry (from "- name:" to the blank line after it),
+#    paste it, and edit. Or use the "Add a lab member" form on GitHub
+#    (Issues -> New issue), which does this for you.
+#
+#  SOMEONE LEAVES: add one line   end: 2026   (and optionally a "now:" line
+#    with their new position). They move to "Former lab members"
+#    automatically, sorted by the year they left. Nothing else to do.
+#
+#  FORMER MEMBERS are grouped automatically from their role (Postdocs,
+#    Graduate students, Post-bacs and lab managers, Undergraduates).
+#    To override, add a line like   group: grads   (postdocs, visitors,
+#    grads, postbacs, undergrads).
+#
+#  PHOTOS go in assets/img/people/ ; write the file name after "photo:".
+#    No photo yet? Leave it out and the site shows their initials.
+#  "bio" and "now" can use Markdown: *italics*, [link text](https://...)
+# =====================================================================
+
+group_photo: lab-group-fall-2026.jpg
+group_caption: "The Sheth Lab, fall 2026"
+
+people:
+  - name: Seema Sheth
+    role: Associate Professor
+    photo: seema-sheth.jpg
+    email: ssheth3@ncsu.edu
+    links:
+      - label: CV
+        url: https://github.com/snsheth/Sheth_CV/blob/master/Sheth_CV.pdf
+    bio: >-
+      Seema joined the [Department of Plant & Microbial Biology](https://pmb.cals.ncsu.edu/)
+      at North Carolina State University in January 2018. Previously, Seema did postdoctoral
+      research at UC Berkeley and the University of Minnesota, and completed her Ph.D. at
+      Colorado State University. Seema is also the Science Director of [GLORIA Great
+      Basin](https://www.gloriagreatbasin.org/), a non-profit organization that is part of
+      the [international GLORIA](https://gloria.ac.at/) effort to study the effects of
+      climate change on alpine plants.
+
+  - name: Lucas Albano
+    role: Postdoctoral Associate
+    start: 2024
+    end: 2026
+    photo: lucas-albano.jpg
+    bio: >-
+      Lucas completed his Ph.D. in Ecology and Evolutionary Biology at the University of
+      Toronto in 2024. He is interested in all things plants, and has conducted
+      undergraduate research in agriculture (plant-microbe interactions), M.Sc. research in
+      plant ecology (responses to permafrost thaw), and Ph.D. research in plant evolutionary
+      ecology (plant-herbivore interactions and responses to climate warming and species
+      introduction). Lucas is building upon his passion for understanding plants by studying
+      adaptation and evolutionary rescue in response to ongoing environmental change using a
+      resurrection study with *Mimulus cardinalis*.
+
+  - name: Lillie Pennington
+    role: NSF Postdoctoral Fellow
+    start: 2023
+    end: 2026
+    photo: lillie-pennington.jpg
+    bio: >-
+      Lillie is an NSF postdoc fellow at the University of Georgia with [Jill
+      Anderson](https://anderson.franklinresearch.uga.edu/) as her primary advisor and Seema
+      and [Liana Burghardt](https://lianaburghardtlab.com/) (Penn State) as co-advisors. She
+      is interested in how adaptive responses vary across a species range. *Chamaecrista
+      fasciculata*, the partridge pea, is the focus of Lillie's post-doctoral research. She
+      is conducting a range-wide survey of the nitrogen-fixing bacteria that colonize the
+      nodules the plant forms on its roots. Lillie is also investigating the extent of local
+      adaptation to local bacterial communities, as well as the impact of climate change on
+      this symbiosis. Lillie earned her degree in the Sexton Lab at UC Merced studying
+      drought effects on natural populations across the range of the cutleaf monkeyflower,
+      *Erythranthe laciniata*.
+
+  - name: Emily Cook
+    pronouns: she/her
+    role: Postdoctoral Associate
+    start: 2026
+    photo: emily-cook.jpg
+    bio: >-
+      Emily completed degrees in Environmental Science and Spatial Data Science at the
+      University of Oregon in 2021, where she studied whether drought-adapted traits and
+      plasticity also help plants resist invasive annual species. She completed her Ph.D.
+      in Biology in the Institute of Ecology and Evolution at the University of Oregon in
+      2026, where she investigated how plasticity varies and evolves across species ranges
+      in response to environmental variability and extreme droughts. Emily is currently
+      studying whether populations can adapt quickly enough to keep pace with climate
+      change and maintain population growth, and how these responses vary across the
+      range of *Mimulus cardinalis*.
+
+  - name: Kaleb Goff
+    role: Ph.D. Student
+    start: 2021
+    photo: kaleb-goff.jpg
+    email: kagoff@ncsu.edu
+    bio: >-
+      Kaleb completed his B.S. in Ecology and Evolutionary Biology at the University of
+      California, Santa Cruz. During his undergrad, Kaleb investigated ecogeographic
+      speciation in sister species of the genus *Clarkia*. During several seasons working as
+      a Park Ranger-Naturalist in Yosemite National Park, he developed a keen interest in
+      the ecology, evolution and conservation of high elevation plants. Kaleb is currently
+      collaborating with GLORIA Great Basin and conducting his own experiments to better
+      understand the current and future impacts of the anthropogenic climate crisis on
+      alpine plant communities in California and Nevada.
+
+  - name: Annabel Lewis
+    role: Ph.D. Student
+    start: 2024
+    photo: annabel-lewis.jpg
+    bio: >-
+      Annabel completed her B.S. in Biology at Davidson College in 2023. While there, she
+      studied germination impediments and requirements in the sister species *Chamaecrista
+      fasciculata* and *Chamaecrista nictitans*. She spent a year as a Research Associate at
+      Colorado State University before joining the Sheth Lab in Fall 2024. Her research
+      interests lie in using intraspecies variation data to forecast population dynamics in
+      response to climate change.
+
+  - name: Juyung Yoo
+    pronouns: he/him
+    role: Ph.D. Student
+    start: 2026
+    photo: juyung-yoo.jpg
+    bio: >-
+      Juyung completed his B.S. in Ecology and Evolutionary Biology at the University of
+      California, Santa Cruz where he studied the mutualistic relationship between biotic
+      soils and desert plant communities in the Mojave Desert. Since graduating, Juyung
+      has worked extensively in the Sierra Nevada Mountains of California with Yosemite
+      National Park and UC Santa Barbara developing a broad background in alpine ecology.
+      He is currently interested in how alpine plant communities will respond to climate
+      change and which ecological factors predict range shifts in plants.
+
+  - name: Molly Bahr
+    role: Field Technician
+    start: 2026
+    end: 2026
+    photo: molly-bahr.jpg
+    bio: >-
+      Molly earned her B.A. in Biology with a focus on Ecology, Animal Behavior, and
+      Conservation from Earlham College in 2022. Following graduation, she gained extensive
+      field experience across diverse ecosystems, including Trinidadian rainforests, the
+      Mojave Desert, and Appalachian Mountains. She has had experience working with a
+      variety of organisms including guppies, bats, deer, and plants. In her free time she
+      enjoys gardening, hiking, and knitting. She is currently the lead field technician for
+      the Partridge Peaple project.
+
+  - name: Eve Eddy
+    role: Undergraduate Researcher
+    start: 2025
+    end: 2026
+    photo: eve-eddy.jpg
+    bio: >-
+      Eve is currently pursuing degrees in Plant Biology and Environmental Sciences and
+      hopes to learn more about how plants exist and survive in their environments. Before
+      and after graduation she plans to learn more about plant ecology and how ecological
+      principles can be used to preserve and revitalize native species. Besides school, Eve
+      loves to go see plants in the wild and appreciates outdoor adventures of all kinds, as
+      long as she can stop and take pictures!
+
+  - name: Everett Strain
+    role: Undergraduate Researcher
+    start: 2025
+    photo: everett-strain.jpg
+    bio: >-
+      Everett is a plant biology major interested in plant evolution and systematics,
+      especially in the context of changing environments. Everett loves live music, hiking,
+      backpacking, and anything involving being in unfamiliar areas.
+
+  - name: Anika Vaidya
+    role: Undergraduate Researcher
+    start: 2025
+    photo: anika-vaidya.jpg
+    bio: >-
+      Anika Vaidya is a first year Plant Biology student who loves learning anything about
+      plants. She hopes to research plant conservation, as well as study native and
+      nonnative species in the future. Outside of school, she loves to read, go hiking, and
+      take care of her many plants!
+
+  - name: Michael Izzo
+    pronouns: he/him
+    role: Undergraduate Researcher
+    start: 2026
+    photo: michael-izzo.jpg
+    bio: >-
+      Michael is an undergraduate student studying plant biology with a focus on ecology,
+      conservation, and entomology. He has done field work on ecosystem burn histories and
+      their impacts on plant community composition. Out of the lab he can be found
+      enjoying the outdoors or practicing for his next concert.
+
+  - name: Samson Janse
+    pronouns: they/them
+    role: Field Technician, scarlet monkeyflower demography
+    start: 2026
+    end: 2026
+    photo: samson-janse.jpg
+    bio: >-
+      Sam earned their B.S. in Biology at the University of California, Santa Cruz. As an
+      undergrad, they worked as a crew leader on the UCSC Forest Ecology Research Plot,
+      where they trained student interns and collected data for long-term research as a
+      part of the Smithsonian ForestGEO network. Through their work as an undergraduate
+      researcher in the UCSC Paleogenomics Lab and internships across Santa Cruz County,
+      they have developed knowledge and skills in restoration, genetics, fire ecology, and
+      biological monitoring. After graduating in spring 2026, Sam became a field technician
+      for the Sheth & Angert Labs where they helped collect long-term demographic data in
+      natural populations across the geographic range of the scarlet monkeyflower.
+
+  - name: Mairin Boshoven
+    pronouns: she/her
+    role: Field Technician, scarlet monkeyflower demography
+    start: 2026
+    end: 2026
+    photo: mairin-boshoven.jpg
+    bio: >-
+      Mairin was a post-bac field technician in the Sheth and Angert labs. She helped
+      collect long-term demographic data in natural populations across the geographic
+      range of the scarlet monkeyflower.
+
+  - name: Meera Butalia
+    pronouns: they/them
+    role: Field Technician, Partridge Peaple
+    start: 2026
+    end: 2026
+    photo: meera-butalia.jpg
+    bio: >-
+      Meera was a post-bac field technician. They helped collect phenology and fitness data
+      for the Partridge Peaple project at Mason Farm Biological Reserve.
+
+  - name: E Redick
+    pronouns: they/them
+    role: Field Technician, Partridge Peaple
+    start: 2026
+    end: 2026
+    photo: e-redick.jpg
+    bio: >-
+      E completed their B.S. in biology with a focus in ecology and a minor in entomology
+      at North Carolina State University in 2023. They have spent the past six years
+      working in the field on various ecological research projects in North Carolina and
+      Oregon. Their research has primarily focused on pollinators, including native bees,
+      the Crystal skipper butterfly, and the frosted elfin butterfly. In their free time
+      they enjoy exploring nature, taking pictures of bugs, and cuddling with their three
+      cats.
+
+  - name: Chloe Roberts
+    pronouns: she/her
+    role: Field Technician, Partridge Peaple
+    start: 2026
+    end: 2026
+    photo: chloe-roberts.jpg
+    bio: >-
+      Chloe is a botanist from North Carolina. She studied Plant Biology and Fisheries,
+      Wildlife, Conservation Biology in her undergraduate at NC State University. Since
+      graduating in 2024, she has worked in native seed collection and rare plant surveys
+      across North Carolina and the Great Basin. Her passion is population demography and
+      dynamics in plants, with a focus in applications for conservation. She plans on
+      pursuing graduate research on the topic. Outside of plants, Chloe enjoys sewing,
+      crafting, outdoor adventures, and being the number one graminoid fan.
+
+  - name: Marty Kacin
+    pronouns: he/him
+    role: REU Student, Partridge Peaple
+    group: undergrads
+    start: 2026
+    end: 2026
+    photo: marty-kacin.jpg
+    bio: >-
+      Marty is a rising senior at Davidson College double-majoring in Biology and
+      Environmental Studies. He was an REU plant field technician with the Sheth Lab in the
+      summer of 2026. He helped conduct phenology surveys of *C. fasciculata* in ambient and
+      warming treatments in order to assess the species’ evolutionary and migratory
+      potential under altered climate regimes. In his free time, you’ll find him hiking
+      the tallest mountain he can find or taking pictures of cool bugs.
+
+  - name: Camryn Friedman
+    pronouns: she/her
+    role: REU Student, Partridge Peaple
+    group: undergrads
+    start: 2026
+    end: 2026
+    photo: camryn-friedman.jpg
+    bio: >-
+      Camryn is an undergraduate at Davidson College and spent the summer collecting data
+      on *Chamaecrista fasciculata* at Mason Farm Biological Reserve. Camryn is an avid
+      birder and co-founded the Davidson College Bird Club.
+
+  - name: Marissa Strebler
+    role: Field Technician
+    start: 2025
+    end: 2025
+    photo: marissa-strebler.jpg
+    bio: >-
+      Marissa graduated from San Diego State University in 2023 with her B.S. in Biology
+      with an Ecology Emphasis. Her undergraduate research focused primarily on
+      predator/prey interactions seen between prairie rattlesnakes and Ord's kangaroo rats
+      using tri-axial accelerometry data. Following graduation, she worked for multiple
+      seasons as a field technician in the Flores-Renteria and Sheth Labs where her tasks
+      ranged from collecting stomatal conductance measurements to gathering fitness data
+      with *Mimulus cardinalis*. Outside of her work, she enjoys going for long hikes in
+      unfavorable weather conditions, birding with friends, and reading.
+
+  - name: Sahalie Pittman
+    role: Field Technician
+    start: 2025
+    end: 2025
+    photo: sahalie-pittman.jpg
+    now: "M.S. student, Laughlin Lab, University of Wyoming"
+    now_note: beginning in Fall 2026
+    bio: >-
+      Sahalie was a post-bac field technician in the Sheth and Angert labs. She helped
+      collect long-term demographic data in natural populations across the geographic range
+      of the scarlet monkeyflower. Sahalie earned a B.A. in Biology from Middlebury College
+      in 2022. In college, she researched desiccation tolerance in desert moss and studied
+      the effects of warming on herbivory in alpine plant communities. Since graduating, she
+      has worked as a field technician collecting seeds, surveying for rare plants, and
+      collecting data for research focused on forest management, post-fire regeneration,
+      forest pathology, and scarlet monkeyflower.
+
+  - name: Kyla Schmitt
+    role: Field Technician
+    start: 2025
+    end: 2025
+    photo: kyla-schmitt.jpg
+    bio: >-
+      Kyla was a post-bac field technician in the Sheth and Angert labs. She helped collect
+      long-term demographic data in natural populations across the geographic range of the
+      scarlet monkeyflower.
+
+  - name: Cristina Payst
+    role: Undergraduate Researcher
+    start: 2023
+    end: 2025
+    photo: cristina-payst.jpg
+    bio: >-
+      Cristina is a Biology student with a concentration in Ecology, Evolution, and
+      Conservation Biology. She loves everything to do with plants and animals and hopes to
+      pursue a career in conservation. In her free time, she can usually be found taking
+      care of her plants, knitting, or crocheting!
+
+  - name: Mataeus Funderburk
+    role: Undergraduate Researcher
+    start: 2022
+    end: 2025
+    photo: mataeus-funderburk.jpg
+    now: "Ph.D. student, Gilbert Lab, Michigan State University"
+    now_note: beginning in Fall 2025
+
+  - name: Catherine Laufenberg
+    role: Undergraduate Researcher
+    start: 2023
+    end: 2025
+    photo: catherine-laufenberg.jpg
+    now: Plant Conservation Technician, North Carolina Botanical Garden
+
+  - name: Sulma Correa
+    role: Undergraduate Researcher
+    start: 2024
+    end: 2024
+    photo: sulma-correa.jpg
+
+  - name: Derek Delong
+    role: Field Technician
+    start: 2024
+    end: 2024
+    photo: derek-delong.jpg
+    bio: >-
+      Derek was a post-bac field technician in the Sheth and Angert labs. He helped collect
+      long-term demographic data in natural populations across the geographic range of the
+      scarlet monkeyflower.
+
+  - name: Maggie Evans
+    role: Field Technician
+    start: 2024
+    end: 2024
+    photo: maggie-evans.jpg
+    now: "Ph.D. student, LaManna Lab, Marquette University"
+    now_note: beginning in Fall 2025
+    bio: >-
+      Maggie earned her B.S. in Environmental Science with an emphasis on Terrestrial and
+      Freshwater Ecology from Western Washington University in 2022. Following graduation,
+      she gained extensive field experience across diverse ecosystems, including the
+      California and Oregon deserts, forests, and riparian systems through the Sheth and
+      Angert Labs. Her other work has taken her into old-growth temperate forests in Oregon,
+      tropical mountain watersheds in Hawaii, and various forest and desert ecosystems
+      throughout the Pacific Northwest. Her doctoral research will investigate how biotic
+      interactions influence environment-diversity relationships and ecosystem functions,
+      with a particular focus on plant community responses to environmental change,
+      population dynamics, legacy effects, and conspecific interactions.
+
+  - name: Robin Bingham
+    role: Visiting Scholar
+    start: 2024
+    end: 2024
+    photo: robin-bingham.jpg
+    bio: >-
+      Robin is an evolutionary ecologist interested in the areas of plant-animal
+      interactions, the evolution of plant defense, and the role of phenotypic plasticity in
+      adaptive evolution. Her recent preoccupation is with the potential for plants to adapt
+      rapidly to climate change and in understanding the evolutionary mechanisms behind that
+      process. Robin visited in Spring 2024 during her sabbatical from Western Colorado
+      University where she is a Professor of Biology. At Western her focus is teaching plant
+      biology and mentoring undergraduate students in research. In her free time, she enjoys
+      human powered aerobic activities appropriate to the season or you can find her at the
+      barn for equine companionship. She recently began learning to play the fiddle and
+      dusted off her knitting needles.
+
+  - name: MC Moazed
+    role: Field Technician
+    start: 2023
+    end: 2023
+    photo: mc-moazed.jpg
+    bio: >-
+      MC helped establish the PERSIST common gardens and led phenology data collection in
+      the southern garden.
+
+  - name: Lindsay Villano
+    role: Field Technician
+    start: 2023
+    end: 2023
+    photo: lindsay-villano.jpg
+    bio: >-
+      Lindsay helped collect fitness data for the PERSIST project.
+
+  - name: James (Nathan) Ross
+    role: Field Technician
+    start: 2023
+    end: 2023
+    photo: nathan-ross.jpg
+    bio: >-
+      Nathan helped collect data and seeds for the Partridge Peaple project.
+
+  - name: Sylvie Amstutz
+    role: Field Technician
+    start: 2023
+    end: 2023
+    photo: sylvie-amstutz.jpg
+
+  - name: Sophie Meng
+    role: Undergraduate Researcher
+    start: 2022
+    end: 2023
+    photo: sophie-meng.jpg
+    now: Research Assistant, Morris Lab, Duke University
+
+  - name: Emma Wilson
+    role: Undergraduate Researcher
+    start: 2021
+    end: 2022
+    photo: emma-wilson.jpg
+
+  - name: Malia Reiss
+    role: Field Technician
+    start: 2022
+    end: 2022
+    photo: malia-reiss.jpg
+
+  - name: Magdalene Lo
+    role: Field Technician
+    start: 2021
+    end: 2021
+    photo: magdalene-lo.jpg
+    now: "M.S. student, Grossenbacher Lab, Cal Poly San Luis Obispo"
+
+  - name: Emma Vtipilthorpe
+    role: "Ph.D. Student (2020–2021)<br>M.R. (non-thesis master's) student (2019–2020)<br>Undergraduate researcher (2018–2019)"
+    end: 2021   # no start: the years are written into the role above
+    photo: emma-vtipilthorpe.jpg
+    now: Irrigation Specialist, CBRE Global Workplace Solutions
+
+  - name: Emily Powell
+    role: Undergraduate Researcher
+    start: 2021
+    end: 2021
+    photo: emily-powell.jpg
+    now: Ph.D. student, Soybean Breeding and Genetics Laboratory, University of Georgia
+
+  - name: Aeran Coughlin
+    role: Lab Manager
+    start: 2019
+    end: 2021
+    photo: aeran-coughlin.jpg
+    now: "Ph.D. student, Wright Lab, Duke University"
+
+  - name: Devin Adas
+    role: Undergraduate Researcher
+    start: 2021
+    end: 2021
+    photo: devin-adas.jpg
+
+  - name: Daisy Ryan
+    role: Undergraduate Researcher
+    start: 2020
+    end: 2021
+    photo: daisy-ryan.jpg
+    now: GIS Technician, Bolton and Menk, Inc.
+
+  - name: Mia Wiegmann
+    role: Undergraduate Researcher
+    start: 2018
+    end: 2021
+    photo: mia-wiegmann.jpg
+    now: Medical student, University of North Carolina's School of Medicine
+
+  - name: Aleah Querns
+    role: M.S. Student
+    start: 2018
+    end: 2020
+    photo: aleah-querns.jpg
+    now: "Ph.D. student, Louthan Lab, Kansas State University"
+
+  - name: Rachel Wooliver
+    role: Postdoctoral Associate
+    start: 2018
+    end: 2020
+    photo: rachel-wooliver.jpg
+    now: "Postdoctoral Research Associate, Jagadamma Lab, University of Tennessee, Knoxville"
+
+  - name: Mariah Kidd
+    role: Undergraduate Researcher
+    start: 2019
+    end: 2020
+    photo: mariah-kidd.jpg
+
+  - name: Brooke Caldwell
+    role: Research Technician/Undergraduate Researcher
+    start: 2019
+    end: 2020
+    photo: brooke-caldwell.jpg
+
+  - name: Natalie Gold
+    role: Undergraduate Researcher
+    start: 2019
+    end: 2019
+    photo: natalie-gold.jpg
+
+  - name: Jessie Torres
+    role: Undergraduate Researcher
+    start: 2018
+    end: 2019
+    photo: jessie-torres.jpg
+
+  - name: Collin Yurish
+    role: Undergraduate Researcher
+    start: 2018
+    end: 2018
+    photo: collin-yurish.jpg
+
+  - name: Irena Brglez
+    role: Lab Manager
+    start: 2018
+    end: 2018
+    photo: irena-brglez.jpg

@@ -1,0 +1,285 @@
+# =====================================================================
+#  PHOTO GALLERY
+#  - Put images in assets/img/photos/ and list them here with a caption.
+#  - Captions can use Markdown (*italics* for species names). Put the year in
+#    the caption, e.g. "(2026)".
+#  - Add  year: 2026  under a photo so it sorts with the others, newest first.
+#  - Sections show in this order. To start a new section, copy a "- section:" line.
+# =====================================================================
+
+- section: Lab Photos
+  photos:
+    - file: fall-2026.jpg
+      caption: "Lab photo (fall 2026)"
+      year: 2026
+    - file: summer-2026.jpg
+      caption: "Lab photo (summer 2026)"
+      year: 2026
+    - file: april-2026.jpg
+      caption: "Lab photo (spring 2026)"
+      year: 2026
+    - file: everett-lucas.jpg
+      caption: "Everett and Lucas (2026)"
+      year: 2026
+    - file: fall-2025.jpg
+      caption: "Lab photo (fall 2025)"
+      year: 2025
+    - file: 2025-spring.jpg
+      caption: "Lab photo (spring 2025)"
+      year: 2025
+    - file: 2024-spring.jpg
+      caption: "Lab photo (spring 2024)"
+      year: 2024
+    - file: 2024-spring-silly.jpg
+      caption: "Silly lab photo (2024)"
+      year: 2024
+    - file: 2024-eclipse.jpg
+      caption: "Kaleb and Lucas admiring the eclipse (2024)"
+      year: 2024
+    - file: 2022-fall-lab.jpg
+      caption: "Lab photo (2022)"
+      year: 2022
+    - file: 2021-emmas.jpg
+      caption: "Emmas (2021)"
+      year: 2021
+    - file: 2021-dice-lab.jpg
+      caption: "With DICE lab (2021)"
+      year: 2021
+    - file: 2021-lab-photo.jpg
+      caption: "Lab photo (2021)"
+      year: 2021
+    - file: 2021-lab-photo-may.jpg
+      caption: "Lab photo, with recent arrival of Will Petry (May 2021)"
+      year: 2021
+    - file: 2020-socially-distant.jpg
+      caption: "Socially distant lab gathering (2020)"
+      year: 2020
+    - file: 2019-lab-hike.jpg
+      caption: "Lab Hike at Johnson Mill Nature Preserve (2019)"
+      year: 2019
+    - file: 2019-lab-photo.jpg
+      caption: "Lab photo, 2019 Photo by Aeran Coughlin"
+      year: 2019
+    - file: 2019-lab-shenanigans.jpg
+      caption: "Lab shenanigans (2019). Photo by Aeran Coughlin"
+      year: 2019
+    - file: 2018-coding-session.jpg
+      caption: "Summer undergrad coding session with Mia Wiegmann, Emma Vtipil, and Brianna Santamaria (2018)"
+      year: 2018
+    - file: 2018-chilton-award.jpg
+      caption: "Emma Vtipil, recipient of Chilton Undergraduate Research Award (2018)"
+      year: 2018
+
+- section: PERSIST
+  photos:
+    - file: cardinalis-greenhouse.jpg
+      caption: "Mimulus cardinalis in the greenhouse (2018)"
+      year: 2018
+    - file: river-wading.jpg
+      caption: "Fieldwork along a river (2017)"
+      year: 2017
+    - file: 2024-friday-fun-phytotron.jpg
+      caption: "Friday fun in the Phytotron (2024)"
+      year: 2024
+    - file: 2018-cardinalis-forest.jpg
+      caption: "Emma Vtipil & Mia Wiegmann in a forest of Mimulus cardinalis (2018)"
+      year: 2018
+    - file: persist-garden-kutella.jpg
+      caption: "A PERSIST common garden of flowering *Mimulus cardinalis* (2024). Photo by Katelin Kutella"
+      year: 2024
+    - file: lucas-training-2025.jpg
+      caption: "Lucas training volunteers for PERSIST data collection (2025)"
+      year: 2025
+    - file: persist-marissa.jpg
+      caption: "PERSIST fieldwork with Marissa (2025)"
+      year: 2025
+
+- section: Partridge Peaple
+  photos:
+    - file: summer-2026-morgan-creek.jpg
+      caption: "Fieldwork at Morgan Creek (2026)"
+      year: 2026
+    - file: partridge-peaple-june-2026.jpg
+      caption: "Partridge Peaple field crew (June 2026)"
+      year: 2026
+    - file: partridge-pea-planting-2026.jpg
+      caption: "Planting a Partridge Peaple plot (2026)"
+      year: 2026
+    - file: molly-partridge-pea.jpg
+      caption: "Molly working in the Partridge Peaple field experiment (2026)"
+      year: 2026
+    - file: chamae-ants.jpg
+      caption: "A partridge pea (*Chamaecrista fasciculata*) seedling in the field (2026)"
+      year: 2026
+    - file: annabel-herbivory.jpg
+      caption: "Annabel surveying herbivory in the field (2026)"
+      year: 2026
+    - file: everett-annabel-planting.jpg
+      caption: "Everett and Annabel planting in the field (2026)"
+      year: 2026
+    - file: eve-2026.jpg
+      caption: "Eve in the field (2026)"
+      year: 2026
+    - file: annabel-phytotron.jpg
+      caption: "Annabel with partridge pea in the Phytotron (2025)"
+      year: 2025
+
+- section: GLORIA Great Basin
+  photos:
+    - file: 2022-goff-reiss-no-fun.jpg
+      caption: "Kaleb Goff, Malia Reiss and Seema pretending to be miserable on top of a beautiful peak in the White Mountains of eastern California (2022)"
+      year: 2022
+    - file: white-mountain-2026.jpg
+      caption: "Fieldwork in the White Mountains of eastern California (2026)"
+      year: 2026
+    - file: white-mountain-2025.jpg
+      caption: "GLORIA Great Basin surveys in the White Mountains (2025)"
+      year: 2025
+    - file: goff-polemonium.jpg
+      caption: "Kaleb Goff measuring Polemonium chartaceum near the top of White Mountain Peak in eastern California (2022)"
+      year: 2022
+    - file: 2021-white-mountain-peak.jpg
+      caption: "Kaleb Goff, GLORIA Great Basin collaborator Brian Smithers, and Seema on White Mountain Peak in California (2021)"
+      year: 2021
+    - file: gloria-3x3-plot.jpg
+      caption: "A GLORIA 3x3 m quadrat cluster (2018)"
+      year: 2018
+
+- section: Miscellaneous
+  photos:
+    - file: 2021-growth-chamber.jpg
+      caption: "Aeran Coughlin & Emma Vtipilthorpe performing growth chamber experiments with Mimulus ringens (2021)"
+      year: 2021
+    - file: 2019-emma-poster.jpg
+      caption: "Emma Vtipil's poster featuring honors thesis research on evolution of flowering time in response to climate change (2019)"
+      year: 2019
+    - file: 2019-sepeeg.jpg
+      caption: "Rachel Wooliver, Emma Vtipil, and Aleah Querns at Southeastern Population Ecology and Evolutionary Genetics meeting in Clemson, SC (2019)"
+      year: 2019
+    - file: ringens-wetland.jpg
+      caption: "Mimulus ringens in a wetland (2019)"
+      year: 2019
+    - file: plant-closeup-hand.jpg
+      caption: "Working with plants in the greenhouse (2019)"
+      year: 2019
+    - file: cardinalis-seeds.jpg
+      caption: "Field-collected seeds from northern-edge, central, and southern-edge populations of Mimulus cardinalis, packed up and ready for transport (2021)"
+      year: 2021
+    - file: lo-collecting-fruits.jpg
+      caption: "Field assistant Magdalene Lo collecting Mimulus cardinalis fruits near northern range edge, Oregon (2021)"
+      year: 2021
+    - file: ringens-greenhouse.jpg
+      caption: "Mimulus ringens on ebb and flood bench in NCSU greenhouse (2021)"
+      year: 2021
+    - file: endophytes.jpg
+      caption: "Fungal endophytes cultured by Rachel Wooliver from Mimulus cardinalis leaves (2019)"
+      year: 2019
+    - file: 2019-cardinalis-seedlings.jpg
+      caption: "Mimulus cardinalis seedlings from Rachel Wooliver's thermal performance experiment (2019)"
+      year: 2019
+    - file: wooliver-torres-measuring.jpg
+      caption: "Rachel Wooliver & Jessie Torres measuring Mimulus cardinalis plants during thermal performance experiments (2019)"
+      year: 2019
+    - file: querns-measuring.jpg
+      caption: "Aleah Querns measuring Mimulus guttatus during thermal performance experiments (2019)"
+      year: 2019
+
+- section: Outreach
+  photos:
+    - file: reach-stars-2025.jpg
+      caption: "Coping with Climate Change exhibit at Reach for the Stars! STEM fair at NC State (2025)"
+      year: 2025
+    - file: reach-stars-1.jpg
+      caption: "Reach for the Stars! STEM fair at NC State (2026)"
+      year: 2026
+    - file: darwin-day-hopscotch.jpg
+      caption: "Hopscotch game at Darwin Day, NC Museum of Natural Sciences (2019)"
+      year: 2019
+    - file: darwin-day-exhibit.jpg
+      caption: "Exhibit at Darwin Day, NC Museum of Natural Sciences (2019)"
+      year: 2019
+
+- section: Monkeyflowers & Other Phrymaceae
+  sort: alphabetical       # photos in this section are listed A–Z by caption (species name)
+  captions: always         # show captions under the photos (other sections show them on hover)
+  photos:
+    - file: mimulus-alatus.jpg
+      caption: "*Mimulus alatus*"
+    - file: mimulus-androsaceus.jpg
+      caption: "*Mimulus androsaceus*"
+    - file: mimulus-angustatus.jpg
+      caption: "*Mimulus angustatus*, Grass Valley"
+    - file: mimulus-aurantiacus.jpg
+      caption: "*Mimulus aurantiacus*"
+    - file: mimulus-bicolor.jpg
+      caption: "*Mimulus bicolor*"
+    - file: mimulus-bigelovii.jpg
+      caption: "*Mimulus bigelovii*"
+    - file: mimulus-bolanderi.jpg
+      caption: "*Mimulus bolanderi*"
+    - file: mimulus-breweri.jpg
+      caption: "*Mimulus breweri*"
+    - file: mimulus-cardinalis.jpg
+      caption: "*Mimulus cardinalis*"
+    - file: mimulus-douglasii.jpg
+      caption: "*Mimulus douglasii*"
+    - file: mimulus-eastwoodiae.jpg
+      caption: "*Mimulus eastwoodiae*"
+    - file: mimulus-filicaulis.jpg
+      caption: "*Mimulus filicaulis*"
+    - file: mimulus-floribundus.jpg
+      caption: "*Mimulus floribundus*, Red Hills"
+    - file: mimulus-fremontii.jpg
+      caption: "*Mimulus fremontii*"
+    - file: mimulus-gemmiparus.jpg
+      caption: "*Mimulus gemmiparus*"
+    - file: mimulus-gracilipes.jpg
+      caption: "*Mimulus gracilipes*, Jose Basin"
+    - file: mimulus-guttatus.jpg
+      caption: "*Mimulus guttatus*, Red Hills"
+    - file: mimulus-inconspicuus.jpg
+      caption: "*Mimulus inconspicuus*"
+    - file: mimulus-jepsonii.jpg
+      caption: "*Mimulus jepsonii*"
+    - file: mimulus-laciniatus.jpg
+      caption: "*Mimulus laciniatus*"
+    - file: mimulus-layneae.jpg
+      caption: "*Mimulus layneae*, Sierra National Forest"
+    - file: mimulus-lewisii-colorado.jpg
+      caption: "*Mimulus lewisii*, Colorado"
+    - file: mimulus-lewisii.jpg
+      caption: "*Mimulus lewisii*, Sierra Nevada"
+    - file: mimulus-mohavensis.jpg
+      caption: "*Mimulus mohavensis*"
+    - file: mimulus-moschatus.jpg
+      caption: "*Mimulus moschatus*, Grout Creek"
+    - file: mimulus-norrisii.jpg
+      caption: "*Mimulus norrisii*"
+    - file: mimulus-parishii.jpg
+      caption: "*Mimulus parishii*, Whitewater Canyon"
+    - file: mimulus-parryi.jpg
+      caption: "*Mimulus parryi*"
+    - file: mimulus-pilosus.jpg
+      caption: "*Mimulus pilosus*"
+    - file: mimulus-primuloides.jpg
+      caption: "*Mimulus primuloides*"
+    - file: mimulus-pulchellus.jpg
+      caption: "*Mimulus pulchellus*, Evergreen Road"
+    - file: mimulus-pulsiferae.jpg
+      caption: "*Mimulus pulsiferae*"
+    - file: mimulus-puniceus.jpg
+      caption: "*Mimulus puniceus*"
+    - file: mimulus-rhodopetra.jpg
+      caption: "*Mimulus rhodopetra*"
+    - file: mimulus-ringens.jpg
+      caption: "*Mimulus ringens*"
+    - file: mimulus-shevockii.jpg
+      caption: "*Mimulus shevockii*"
+    - file: mimulus-suksdorfii.jpg
+      caption: "*Mimulus suksdorfii*"
+    - file: mimulus-torreyi.jpg
+      caption: "*Mimulus torreyi*"
+    - file: mimulus-verbenaceus.jpg
+      caption: "*Mimulus verbenaceus*"
+    - file: phryma-leptostachya.jpg
+      caption: "*Phryma leptostachya*"

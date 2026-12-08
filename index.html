@@ -1,0 +1,31 @@
+---
+layout: default
+title: Home
+---
+<section class="hero hero-scenic">
+  <div class="hero-photo" role="img" aria-label="Alpine wildflowers on a rocky ridge in the White Mountains of California"></div>
+  <div class="wrap hero-inner">
+    <div class="hero-text">
+      <h1>{{ site.home_heading | default: "Plant Evolution and Ecology" }}</h1>
+      <p class="lede">We study the processes that promote or hinder adaptation at various biological scales, including populations, species, and communities. We combine quantitative genetics, spatial and statistical models, and field and greenhouse experiments to tackle key questions in biogeography, ecology, and evolution.</p>
+      <p>We are based in the <a href="{{ site.department_url }}">{{ site.department_name }}</a> at <a href="{{ site.university_url }}">{{ site.university_name }}</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section home-news">
+  <div class="wrap narrow">
+    <div class="section-head">
+      <h2>Lab News</h2>
+      <a class="more" href="{{ '/news.html' | relative_url }}">All news →</a>
+    </div>
+    {% for season in site.data.news limit: site.home_news_seasons %}
+      <h3 class="season">{{ season.season }}</h3>
+      <ul class="news-list">
+        {% for item in season.items %}<li>{{ item | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>{% endfor %}
+      </ul>
+    {% endfor %}
+    <p class="note"><strong>*** if you are a former Sheth lab member and have updates to share, please get in touch with Seema. We love hearing from you!!! ***</strong></p>
+    <p class="note"><strong>*** header logo designed by Aeran Coughlin &amp; Mia Wiegmann</strong></p>
+  </div>
+</section>

@@ -1,0 +1,40 @@
+---
+layout: default
+title: People
+---
+{% assign ppl = site.data.people %}
+{% capture gp %}/assets/img/people/{{ ppl.group_photo }}{% endcapture %}
+{% assign gp_file = site.static_files | where: "path", gp | first %}
+<section class="page-head">
+  <div class="wrap">
+    <h1>People</h1>
+    {% if gp_file %}
+    <figure class="group-photo">
+      <img src="{{ gp | relative_url }}" alt="Sheth Lab group photo">
+      <figcaption>{{ ppl.group_caption }}</figcaption>
+    </figure>
+    {% endif %}
+  </div>
+</section>
+
+<div class="wrap">
+  <h2 class="section-title">Current Lab Members</h2>
+  <div class="people-grid">
+    {% assign current = ppl.people | where_exp: "p", "p.end == nil" %}
+    {% for p in current %}{% include person.html person=p %}{% endfor %}
+  </div>
+
+  <h2 class="section-title">Former Lab Members</h2>
+  {% assign former = ppl.people | where_exp: "p", "p.end" | sort: "end" | reverse %}
+  {% assign groups = "postdocs|Postdocs,visitors|Visiting Scholars,grads|Graduate Students,undergrads|Undergraduate Researchers,postbacs|Post-bacs and Lab Managers" | split: "," %}
+  {% for grp in groups %}
+    {% assign key = grp | split: "|" | first %}{% assign label = grp | split: "|" | last %}
+    {% capture cards %}{% for p in former %}{% include person-group.html p=p %}{% if g == key %}{% include person.html person=p alum=true %}{% endif %}{% endfor %}{% endcapture %}
+    {% if cards contains "person-alum" %}
+    <h3 class="alumni-group">{{ label }}</h3>
+    <div class="people-grid alumni">{{ cards }}</div>
+    {% endif %}
+  {% endfor %}
+
+  <p class="note"><strong>*** if you are a former Sheth lab member and have updates to share, please <a href="mailto:{{ site.email }}">get in touch with Seema</a>. We love hearing from you!!! ***</strong></p>
+</div>

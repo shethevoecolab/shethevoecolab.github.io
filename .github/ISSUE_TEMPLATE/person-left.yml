@@ -1,0 +1,28 @@
+name: "🎓 Move someone to Former lab members"
+description: Mark a current lab member as former (and add their new position).
+title: "Lab member moving on"
+labels: ["site: person left"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fill this in and press **Submit new issue**. The website updates itself within a couple of minutes.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: Exactly as it appears on the People page.
+    validations:
+      required: true
+  - type: input
+    id: end
+    attributes:
+      label: Year they left
+      placeholder: "2026"
+    validations:
+      required: true
+  - type: input
+    id: now
+    attributes:
+      label: Current position (optional)
+      description: e.g. "Ph.D. student, [Smith Lab](https://...), University of X"

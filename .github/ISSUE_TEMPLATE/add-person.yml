@@ -1,0 +1,54 @@
+name: "🌱 Add a lab member"
+description: Add a new person to the People page.
+title: "New lab member"
+labels: ["site: add person"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fill this in and press **Submit new issue**. The website updates itself within a couple of minutes.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      placeholder: Jane Doe
+    validations:
+      required: true
+  - type: input
+    id: pronouns
+    attributes:
+      label: Pronouns (optional)
+      placeholder: she/her
+  - type: input
+    id: role
+    attributes:
+      label: Role
+      description: e.g. Ph.D. Student, Postdoctoral Associate, Undergraduate Researcher, Field Technician
+    validations:
+      required: true
+  - type: input
+    id: start
+    attributes:
+      label: Start year
+      placeholder: "2026"
+    validations:
+      required: true
+  - type: input
+    id: email
+    attributes:
+      label: E-mail (optional)
+  - type: input
+    id: website
+    attributes:
+      label: Personal website (optional)
+      placeholder: https://...
+  - type: textarea
+    id: bio
+    attributes:
+      label: Bio
+      description: A short paragraph. *Italics* and [links](https://...) work.
+  - type: textarea
+    id: photo
+    attributes:
+      label: Photo
+      description: Drag and drop one photo into this box (a square-ish headshot works best).

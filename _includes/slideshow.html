@@ -1,0 +1,17 @@
+{% comment %} Photo slideshow. The photos and captions come from _data/slideshow.yml {% endcomment %}
+<figure class="slideshow research-slideshow" data-seconds="{{ site.slideshow_seconds | default: 6 }}" aria-roledescription="carousel" aria-label="Research photos">
+      <div class="slides">
+        {% for sl in site.data.slideshow %}{% capture sp %}/assets/img/{{ sl.file }}{% endcapture %}{% assign sf = site.static_files | where: "path", sp | first %}{% if sf %}
+        <div class="slide{% if forloop.first %} on{% endif %}" aria-roledescription="slide">
+          <img src="{{ sp | relative_url }}" alt="{{ sl.caption | remove: '*' | escape }}"{% if sl.position %} style="object-position: {{ sl.position }}"{% endif %}{% unless forloop.first %} loading="lazy"{% endunless %}>
+          <img class="slide-bg" src="{{ sp | relative_url }}" alt="" aria-hidden="true"{% unless forloop.first %} loading="lazy"{% endunless %}>
+          <figcaption>{{ sl.caption | markdownify | remove: "<p>" | remove: "</p>" | strip }}</figcaption>
+        </div>{% endif %}{% endfor %}
+      </div>
+      <div class="slide-controls">
+        <button type="button" class="slide-prev" aria-label="Previous photo">‹</button>
+        <span class="slide-dots" role="tablist"></span>
+        <button type="button" class="slide-pause" aria-label="Pause slideshow">❚❚</button>
+        <button type="button" class="slide-next" aria-label="Next photo">›</button>
+      </div>
+    </figure>

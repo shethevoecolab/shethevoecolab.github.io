@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title and page.title != "Home" %}{{ page.title }} · {% endif %}{{ site.title }} · {{ site.tagline }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | strip }}">
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@600;700&family=IBM+Plex+Mono:wght@400;600&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Outfit:wght@400;600;700&family=Fredoka:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/fonts.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  {% assign favicon = site.static_files | where: "path", "/assets/img/favicon.png" | first %}
+  {% if favicon %}<link rel="icon" href="{{ '/assets/img/favicon.png' | relative_url }}">{% endif %}
+</head>
+<body class="theme-{{ site.theme | default: 'field-guide' }} layout-{{ site.layout_style | default: 'classic' }} research-{{ site.research_style | default: 'magazine' }} fonts-{{ site.font_pair | default: 'fraunces' }}">
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} home">
+        {% assign logo = site.static_files | where: "path", "/assets/img/sheth-lab-logo.png" | first %}
+        {% if logo %}
+          <img src="{{ '/assets/img/sheth-lab-logo.png' | relative_url }}" alt="Sheth Evolutionary Ecology Lab">
+        {% else %}
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-text">sheth evolutionary ecology lab</span>
+        {% endif %}
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        {% for item in site.nav %}
+          <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} class="active" aria-current="page"{% endif %}>{{ item.title }}</a>
+        {% endfor %}
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-title">{{ site.title }}</p>
+        <p>{{ site.department_name }}<br>{{ site.university_name }}<br>Box 7612, Raleigh, NC 27695</p>
+      </div>
+      <div>
+        <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+        <p><a href="{{ site.scholar }}">Google Scholar</a>{% if site.bluesky %} · <a href="https://bsky.app/profile/{{ site.bluesky }}">Bluesky</a>{% endif %}</p>
+      </div>
+      <div class="footer-small">
+      </div>
+    </div>
+  </footer>
+  {% if page.scripts %}<script src="{{ '/assets/js/site.js' | relative_url }}"></script>{% endif %}
+</body>
+</html>

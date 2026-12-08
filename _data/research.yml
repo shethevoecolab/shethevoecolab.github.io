@@ -1,0 +1,233 @@
+# =====================================================================
+#  RESEARCH
+#  - Each project has: id (used in links, no spaces), title, short_title and
+#    summary (used on the home page cards), image (in assets/img/research/),
+#    body (Markdown, can have several paragraphs), and related publications.
+#  - The order here is the order on the Research page and home page.
+# =====================================================================
+
+intro: >-
+  Every species eventually reaches limits to its geographic range, leading to the
+  question of what prevents a species from expanding its range via niche evolution.
+  We examine the effects of quantitative genetic variation, individual fitness, and
+  demographic processes on the dynamics of adaptation to novel conditions such as
+  those beyond range edges or those that have arisen due to climatic changes.
+  Further, we investigate why some species can evolve broad climatic niches and
+  large geographic ranges, while other species are narrowly restricted to a limited
+  range of environments and places. At the community level, we study the effects of
+  changing climate on community composition and climatic niche affinities.
+  Cumulatively, our research provides a comprehensive understanding of constraints
+  to niche evolution within and among populations, species, and communities.
+
+projects:
+  - id: persist
+    short_title: "PERSIST: Evolutionary rescue"
+    title: "PERSIST: Predicting Evolutionary Rescue of a Species In Space and Time"
+    summary: Can scarlet monkeyflower populations adapt fast enough to keep up with drought and heat?
+    image: persist-common-garden.jpg
+    image_alt: A PERSIST common garden of flowering scarlet monkeyflower
+    body: |
+      Adaptive evolution is a key means for populations to persist under environmental
+      change. Yet, whether populations can adapt quickly enough to keep up with the rapid
+      pace of changing climate remains largely unknown, and range limit theory suggests
+      that the probability of evolutionary rescue varies across species’ ranges. To
+      predict evolutionary change, we can **1)** estimate the evolutionary response in
+      phenotypes from one generation to the next via the breeder’s equation, or **2)**
+      directly predict the rate of adaptation via the fundamental theorem of natural
+      selection.
+
+      As part of an [NSF-funded Bridging Ecology and Evolution project](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2131815)
+      with co-PIs [Chris Muir](https://cdmuir.netlify.app/#about) (University of Wisconsin, Madison),
+      [Lluvia Flores-Rentería](https://lluviafloresr.wixsite.com/lluviafloreslab) (San Diego State U),
+      [Jeff Diez](https://blogs.uoregon.edu/diez/) (U of Oregon), and
+      [Jay Sexton](https://sextonlab.ucmerced.edu/) (UC Merced), we will integrate these two
+      evolutionary approaches with population ecology models by investigating whether
+      evolution can rescue populations from decline when they encounter rapid
+      environmental change. We will address the following aims about how the
+      probability of evolutionary rescue varies across a species’ range:
+
+      1. Quantify natural selection in contrasting environments by linking traits, fitness components, and population growth,
+      2. Assess the extent to which the breeder’s equation predicts realized rates of trait evolution across the species’ range, and
+      3. Determine where in the species’ range evolutionary rescue is most likely based on standing genetic variation for fitness.
+
+      To address these objectives, we will perform a resurrection study comparing
+      ancestors and descendants derived from seed collected before and after a period of
+      severe drought and heat in western North America. We will transplant seedlings from
+      leading-edge, central, and trailing-edge populations of the perennial herb,
+      *Mimulus cardinalis*, into three common gardens at differing range positions and
+      quantify natural selection on traits, additive genetic variances for traits and
+      fitness, and differences in population growth rates and traits between ancestors
+      and descendants.
+    related:
+      - label: Sheth & Angert 2016, American Naturalist
+        url: https://doi.org/10.1086/684440
+      - label: Wooliver et al. 2020, Evolution
+        url: https://doi.org/10.1111/evo.14041
+      - label: Vtipil & Sheth 2020, Ecology & Evolution
+        url: https://doi.org/10.1002/ece3.7011
+      - label: Preston et al. 2022, Molecular Ecology
+        url: https://doi.org/10.1111/mec.16300
+
+  - id: ltreb
+    short_title: Population persistence in a variable world
+    title: Population persistence in a variable world
+    summary: A decade of range-wide demography to understand how climate shapes population stability.
+    image: ltreb.png
+    image_fit: contain
+    image_size: large      # 20% bigger than the other project pictures
+    image_alt: "Conceptual figure: common gardens and core demographic data link traits and environment to vital rates and population dynamics"
+    body: |
+      Evaluating how climate alters demographic rates is crucial for understanding
+      current population dynamics and predicting population trajectories and species
+      distributions in response to climate change. We are collaborating with
+      [Amy Angert](https://angert.github.io/index.html) (UBC) on an
+      [NSF LTREB project](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2311414&HistoricalAwards=false)
+      with the goal of advancing our understanding of how spatiotemporal variation in
+      climatic drivers affects population stability and persistence. We have the
+      following aims over the next ten years:
+
+      1. Test when responses of vital rates (e.g., survival, growth, fecundity) to temporal environmental variation promote climate buffering or tracking, and assess how these mechanisms vary across spatial gradients in life history and climate.
+      2. Evaluate how local adaptation of life history and other traits modifies range-wide inferences of population dynamics.
+      3. Assess the contributions of phenotypic plasticity and genetic adaptation to demographic stability following extreme events.
+
+      To address these objectives, we will build a demographic data set of unparalleled
+      scope using the scarlet monkeyflower (*Mimulus cardinalis*), a widespread perennial
+      herb that spans a broad latitudinal and climatic gradient in western North America.
+      This species is an ideal model for understanding population persistence and
+      adaptation in a rapidly changing climate because we can uniquely synthesize
+      extensive observational and experimental datasets. Our combination of large-scale
+      and long-term demographic observations (21 populations over 10–21 years),
+      experimental work in greenhouse and field common gardens (from the PERSIST project
+      above), and genomic studies makes this a particularly powerful system for
+      dissecting how historical and contemporary climate adaptation shape distribution
+      and abundance.
+    related:
+      - label: Sheth & Angert 2018, PNAS
+        url: https://doi.org/10.1073/pnas.1715899115
+
+  - id: partridge-pea
+    short_title: "Partridge Peaple: Range-wide forecasts"
+    title: Integrating evolutionary and migratory potential of *Chamaecrista fasciculata* into forecasts of range-wide population dynamics under climate change
+    summary: Combining genomics, gene flow, and common gardens to forecast how partridge pea will fare.
+    image: partridge-pea-seeds.jpg
+    image_alt: Partridge pea seeds arranged in a petri dish
+    body: |
+      Populations across species' ranges likely vary in their migratory and adaptive
+      potential under climate change, yet we lack a comprehensive understanding of which
+      populations are most vulnerable to climate change because forecasts of range
+      shifts often fail to account for population-level variation in plasticity and
+      genetic variation. We ask: to what extent can we improve mechanistic predictions
+      of range dynamics under climate change by modelling genomic variation, gene flow
+      rates, plasticity, and additive genetic variances in traits and fitness?
+
+      This NSF-funded [Organismal Response to Climate Change project](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2220928&HistoricalAwards=false)
+      involves a highly collaborative team of researchers, including
+      [Jill Anderson](https://anderson.franklinresearch.uga.edu/),
+      [Megan DeMarche](http://demarchelab.weebly.com/) (University of Georgia),
+      [Susana Wadgymar](https://smwadgymar.weebly.com/) (Davidson College),
+      [Emily Josephs](https://josephslab.github.io/) (Michigan State University), and
+      [Jenny Cruse-Sanders](https://news.uga.edu/botanical-garden-director-17/) (State Botanical Garden of Georgia).
+      We are combining approaches from evolutionary biology, field ecology, and
+      population genomics to forecast range-wide dynamics under climate change in a
+      native legume (*Chamaecrista fasciculata*) that is broadly distributed across
+      central and eastern North America to address the following aims:
+
+      1. Examine the migratory potential of populations under climate change using population genomic estimators of historical gene flow.
+      2. Evaluate adaptive potential by exposing paternal half-sib families from 12 populations to contemporary climates and simulated climate change in common gardens across the range (including a garden near Raleigh, NC!).
+      3. Forecast eco-evolutionary dynamics under climate change using models that differ in the degree to which they incorporate data on species occurrence, additive genetic variance in fitness in response to climate, trait expression, sequence variation, and gene flow.
+
+      Our work will provide a robust framework for predictions of range-wide responses
+      to climate change in systems that are less amenable to manipulation. We will
+      collaborate with conservation practitioners in the
+      [Georgia Plant Conservation Alliance](https://botgarden.uga.edu/conservation-science/georgia-plant-conservation-alliance/)
+      and [Southeastern Grasslands Institute](https://www.segrasslands.org/) to produce
+      risk assessment tools that project range dynamics under climate change for
+      endangered plant species.
+    related:
+      - label: Sheth et al. 2018, Evolution
+        url: https://doi.org/10.1111/evo.13614
+      - label: Pain et al. 2018, American Journal of Botany
+        url: https://doi.org/10.1002/ajb2.1077
+      - label: Kulbaba et al. 2019, Evolution
+        url: https://doi.org/10.1111/evo.13830
+      - label: Lee-Yaw et al. 2022, Ecography
+        url: https://doi.org/10.1111/ecog.05877
+      - label: Wadgymar et al. 2022, AREES
+        url: https://www.annualreviews.org/doi/10.1146/annurev-ecolsys-012722-035231
+
+  - id: alpine
+    short_title: Climate change and alpine communities
+    title: Effects of changing climate on community assembly
+    summary: Long-term monitoring of mountaintop plant communities with GLORIA Great Basin.
+    image: gloria.png
+    image_fit: contain
+    image_alt: GLORIA Great Basin logo
+    body: |
+      If climate is important in structuring plant communities on mountaintops, then
+      climate change should result in losses of cool-adapted species and increases of
+      warm-adapted species in these communities. Through collaborating with the
+      non-profit organization [GLORIA (Global Observation Research Initiative in Alpine Environments) Great Basin](https://www.gloriagreatbasin.org/),
+      we contribute to long-term monitoring of 29 peaks in 8 target regions in California
+      and Nevada. Our goal is to examine the effects of climate change on alpine plant
+      communities as part of a broader international effort using the same protocol on
+      mountain peaks across the globe.
+
+      As a first step to understanding how climate structures alpine plant communities
+      in this region, we studied how communities are distributed across multiple scales
+      of climatic complexity ranging from a single elevation of one peak to an elevation
+      gradient encompassing the entire range of the White Mountains in California. We
+      found that the presence and abundance of cool, wet-adapted species increased
+      strongly with elevation across the entire mountain range, but these relationships
+      were weaker within any given peak ([Smithers & Oldfather et al. 2020](https://doi.org/10.1002/ajb2.1376)).
+      These findings suggest that climate was important in structuring communities at
+      broad spatial scales, but that micro-climatic and non-climatic factors were more
+      likely to shape community assembly at finer scales. ***While species might move
+      upslope in response to climate change at broad spatial scales, pockets of suitable
+      habitat at finer spatial scales may buffer plants under changing climate.***
+    related:
+      - label: Smithers & Oldfather et al. 2020, American Journal of Botany
+        url: https://doi.org/10.1002/ajb2.1376
+      - label: Goff et al. 2025, Ecosphere
+        url: https://doi.org/10.1002/ecs2.70197
+
+  - id: range-size
+    short_title: Climatic niche width and range size
+    title: Climatic niche width and geographic range size
+    summary: Why do some species have broad niches and huge ranges while close relatives are rare?
+    image: range-size.png
+    image_fit: contain
+    image_size: large      # 20% bigger than the other project pictures
+    image_alt: Thermal performance curves of a narrow- and a widespread species, and the relationship between climatic niche width and geographic range size
+    body: |
+      Closely related species often differ dramatically in their geographic range sizes,
+      with implications for extinction risk. One key hypothesis about variation in
+      geographic range size among species is that species with larger geographic ranges
+      have evolved broader environmental tolerances than those with small ranges,
+      perhaps due to reduced adaptive potential in narrowly distributed species.
+      Previously, we ***experimentally showed that geographically widespread species
+      have broader thermal tolerances than narrowly distributed species***. Moreover,
+      species with broader thermal tolerance experience greater variation in temperature
+      across their ranges and have higher genetic variation for thermal tolerance,
+      illustrating how both ***extrinsic and intrinsic factors shape variation in
+      environmental tolerance among species*** ([Sheth & Angert 2014](https://doi.org/10.1111/evo.12494)).
+
+      In a study using ecological niche models of all western North American
+      monkeyflower species, climatic niche width was a strong predictor of geographic
+      range size ([Sheth et al. 2014](https://doi.org/10.1111/jbi.12378)), suggesting
+      that ***species with narrow niches and small geographic ranges may be doubly at
+      risk of extinction***. In collaboration with [Amy Angert](https://angert.github.io/index.html)
+      and [Naia Morueta-Holme](https://naiamoruetaholme.wordpress.com/), we recently
+      conducted a meta-analysis highlighting the paucity of plant studies that test the
+      relative importance of multiple hypotheses in explaining variation in geographic
+      range size ([Sheth et al. 2020](https://doi.org/10.1111/nph.16406)). We are excited
+      to develop studies that fill this knowledge gap, and tackle questions about how
+      niche breadth is partitioned among individuals, populations, and species.
+    related:
+      - label: Sheth & Angert 2014, Evolution
+        url: https://doi.org/10.1111/evo.12494
+      - label: Sheth et al. 2014, Journal of Biogeography
+        url: https://doi.org/10.1111/jbi.12378
+      - label: Sheth et al. 2020, New Phytologist
+        url: https://doi.org/10.1111/nph.16406
+      - label: Coughlin, Wooliver & Sheth 2022, Ecology & Evolution
+        url: https://doi.org/10.1002/ece3.9434

@@ -1,0 +1,38 @@
+name: "🌿 Add several lab members"
+description: Add many people at once (e.g. a new cohort of undergrads or REU students).
+title: "New lab members"
+labels: ["site: add people"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fill this in and press **Submit new issue**. The website updates itself within a couple of minutes.
+  - type: textarea
+    id: people
+    attributes:
+      label: People
+      description: |
+        One block per person, separated by a line with three dashes (---).
+        Only Name, Role and Start are required. *Italics* and [links](https://...) work in Bio.
+      value: |
+        Name: Jane Doe
+        Pronouns: she/her
+        Role: Undergraduate Researcher
+        Start: 2026
+        Email:
+        Website:
+        Bio: Jane is a plant biology major who loves alpine plants.
+        ---
+        Name: John Smith
+        Role: REU Student
+        Start: 2026
+        Bio: John studies pollination in *Mimulus*.
+    validations:
+      required: true
+  - type: textarea
+    id: photos
+    attributes:
+      label: Photos
+      description: |
+        Drag and drop all the photos here at once. Name each file after the person
+        (e.g. Jane_Doe.jpg or "Jane Doe.jpg") so the site can match it up.

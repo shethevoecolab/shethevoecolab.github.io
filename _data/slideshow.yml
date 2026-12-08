@@ -1,0 +1,24 @@
+# =====================================================================
+#  RESEARCH-PAGE SLIDESHOW (shown at the top of the Research page)
+#  - Photos rotate every few seconds, in this order.
+#  - "file" is a path inside assets/img/ (e.g. photos/my-photo.jpg).
+#  - To add one: upload the photo to assets/img/photos/ and add two lines.
+#  - Wide (landscape) photos look best. Captions can use *italics*.
+#  - Seconds per photo is set by slideshow_seconds in _config.yml.
+# =====================================================================
+
+- file: photos/cardinalis-greenhouse.jpg
+  caption: Flowering scarlet monkeyflower (*Mimulus cardinalis*) in the greenhouse
+- file: photos/2019-cardinalis-seedlings.jpg
+  caption: "*Mimulus cardinalis* seedlings from a thermal performance experiment"
+- file: photos/gloria-3x3-plot.jpg
+  caption: A GLORIA 3x3 m quadrat cluster on a mountain summit
+- file: photos/polemonium-chartaceum.jpg
+  caption: "*Polemonium chartaceum* (sky pilot) near the summit of White Mountain Peak, California"
+- file: photos/partridge-pea-planting-2026.jpg
+  caption: Planting a Partridge Peaple plot
+  position: center 62%    # optional: which part of the photo to keep in view (0% = top, 100% = bottom)
+- file: photos/mimulus-cardinalis-river.jpg
+  caption: Scarlet monkeyflower (*Mimulus cardinalis*) along a river in California
+- file: photos/persist-garden-kutella.jpg
+  caption: A PERSIST common garden of flowering *Mimulus cardinalis*. Photo by Katelin Kutella

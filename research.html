@@ -1,0 +1,37 @@
+---
+layout: default
+title: Research
+scripts: true
+---
+<section class="page-head">
+  <div class="wrap">
+    <h1>Research</h1>
+    {% include slideshow.html %}
+    <p class="lede">{{ site.data.research.intro }}</p>
+    <nav class="jump" aria-label="Projects">
+      {% for p in site.data.research.projects %}<a href="#{{ p.id }}">{{ p.short_title }}</a>{% endfor %}
+    </nav>
+  </div>
+</section>
+
+<div class="wrap">
+  {% for p in site.data.research.projects %}
+    {% capture img_path %}/assets/img/research/{{ p.image }}{% endcapture %}
+    {% assign img_file = site.static_files | where: "path", img_path | first %}
+    <article class="project" id="{{ p.id }}">
+      <h2>{{ p.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</h2>
+      <div class="project-body">
+        <figure class="project-media{% if p.image_fit == 'contain' %} fit-contain{% endif %}{% if p.image_size == 'large' %} media-large{% elsif p.image_size == 'small' %} media-small{% endif %}">
+          {% if img_file %}<img src="{{ img_path | relative_url }}" alt="{{ p.image_alt }}" loading="lazy">{% endif %}
+        </figure>
+        <div class="project-text">
+          <div class="prose">{{ p.body | markdownify }}</div>
+          {% if p.related %}
+            <h3 class="related-head">Related Publications</h3>
+            <p class="related">{% for r in p.related %}<a class="pill" href="{{ r.url }}">{{ r.label }}</a>{% endfor %}</p>
+          {% endif %}
+        </div>
+      </div>
+    </article>
+  {% endfor %}
+</div>
