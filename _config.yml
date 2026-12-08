@@ -30,7 +30,7 @@ university_url: https://www.ncsu.edu/
 #   herbarium    (vintage specimen sheets, typewriter labels)
 #   alpine       (crisp and modern, sky blue and slate)
 #   desert-bloom (playful, magenta and sand)
-theme: field-guide
+color_theme: field-guide
 # Page layout. Options: classic (centred logo, link bar underneath, big slideshow — closest to the old site),
 #   split (logo and links on one row, slideshow beside the description), banner (full-width slideshow with the description on top of it)
 layout_style: classic
