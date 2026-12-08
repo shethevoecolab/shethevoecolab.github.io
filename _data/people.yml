@@ -24,6 +24,7 @@ group_caption: "The Sheth Lab, fall 2026"
 
 people:
   - name: Seema Sheth
+    pronouns: she/her
     role: Associate Professor
     photo: seema-sheth.jpg
     email: ssheth3@ncsu.edu
@@ -89,6 +90,7 @@ people:
       range of *Mimulus cardinalis*.
 
   - name: Kaleb Goff
+    pronouns: he/him
     role: Ph.D. Student
     start: 2021
     photo: kaleb-goff.jpg
@@ -104,6 +106,7 @@ people:
       alpine plant communities in California and Nevada.
 
   - name: Annabel Lewis
+    pronouns: she/her
     role: Ph.D. Student
     start: 2024
     photo: annabel-lewis.jpg
@@ -130,6 +133,7 @@ people:
       change and which ecological factors predict range shifts in plants.
 
   - name: Molly Bahr
+    pronouns: she/her
     role: Field Technician
     start: 2026
     end: 2026
@@ -157,6 +161,7 @@ people:
       long as she can stop and take pictures!
 
   - name: Everett Strain
+    pronouns: he/him
     role: Undergraduate Researcher
     start: 2025
     photo: everett-strain.jpg
@@ -166,6 +171,7 @@ people:
       backpacking, and anything involving being in unfamiliar areas.
 
   - name: Anika Vaidya
+    pronouns: she/her
     role: Undergraduate Researcher
     start: 2025
     photo: anika-vaidya.jpg
