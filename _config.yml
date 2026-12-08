@@ -42,7 +42,7 @@ research_style: zigzag
 font_pair: dm
 
 # Home page settings
-slideshow_seconds: 6             # home-page slideshow speed (photos are listed in _data/slideshow.yml)
+slideshow_seconds: 3             # home-page slideshow speed (photos are listed in _data/slideshow.yml)
 home_news_seasons: 3            # how many news seasons to show on the home page
 news_open_seasons: 3            # News page: newest seasons shown open; older ones fold into the Archive
 home_recent_pubs: 5             # how many recent papers to show on the home page
