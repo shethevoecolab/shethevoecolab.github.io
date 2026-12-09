@@ -568,3 +568,9 @@ body .slideshow.research-slideshow .slides { aspect-ratio: 4 / 3; height: auto; 
 .news-list li ul { list-style: none; margin: 8px 0 0; padding-left: 18px; }
 .news-list li ul li { list-style: none; }
 .news-list li ul li::marker { content: none; }
+
+/* footer icon links (Google Scholar, Bluesky) */
+.footer-icons { display: flex; gap: 16px; align-items: center; }
+.footer-icons a { display: inline-flex; line-height: 1; opacity: .9; }
+.footer-icons svg { width: 26px; height: 26px; }
+.footer-icons a:hover { opacity: 1; }

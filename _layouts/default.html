@@ -11,7 +11,7 @@
   {% assign favicon = site.static_files | where: "path", "/assets/img/favicon.png" | first %}
   {% if favicon %}<link rel="icon" href="{{ '/assets/img/favicon.png' | relative_url }}">{% endif %}
 </head>
-<body class="theme-{{ site.color_theme | default: 'field-guide' }} layout-{{ site.layout_style | default: 'classic' }} research-{{ site.research_style | default: 'magazine' }} fonts-{{ site.font_pair | default: 'fraunces' }}">
+<body class="theme-{{ site.color_theme | default: 'field-guide' }} layout-{{ site.layout_style | default: 'classic' }} research-{{ site.research_style | default: 'zigzag' }} fonts-{{ site.font_pair | default: 'dm' }}">
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} home">
@@ -42,7 +42,7 @@
       </div>
       <div>
         <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
-        <p><a href="{{ site.scholar }}">Google Scholar</a>{% if site.bluesky %} · <a href="https://bsky.app/profile/{{ site.bluesky }}">Bluesky</a>{% endif %}</p>
+        <p class="footer-icons"><a href="{{ site.scholar }}" aria-label="Google Scholar" title="Google Scholar">{% include icons/google-scholar.svg %}</a>{% if site.bluesky %}<a href="https://bsky.app/profile/{{ site.bluesky }}" aria-label="Bluesky" title="Bluesky">{% include icons/bluesky.svg %}</a>{% endif %}</p>
       </div>
       <div class="footer-small">
       </div>
